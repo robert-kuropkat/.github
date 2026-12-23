@@ -20,6 +20,10 @@ python tools/prepare_repository_setup_tasks.py --wiki ../Doers-of-Stuff.wiki
 python tools/prepare_repository_setup_tasks.py --wiki ../Doers-of-Stuff.wiki --check
 ```
 
-The first two commands prepare one hub plus five guide bodies. The second pair prepares nine bounded Task proposals from the wiki backlog. All generated content is ignored local output. Real parent, Mission, Vision, assignee, reviewer, and accepted scope must be recorded in GitHub before a Task becomes Ready. Nothing here creates issues or configures live GitHub settings.
+The first two commands prepare one hub plus six guide bodies. The second pair prepares nine bounded Task proposals from the wiki backlog. All generated content is ignored local output. Real parent, Mission, Vision, assignee, reviewer, and accepted scope must be recorded in GitHub before a Task becomes Ready. Nothing here creates issues or configures live GitHub settings.
 
 Existing onboarding commands/config remain valid. After canonical issue adoption, move to the accepted-issue export pipeline rather than maintaining two independent editable sources.
+
+## Published review drafts
+
+The initial issue drafts are now published with actual parent links. See the [publication register](published-issue-drafts.md) for URLs, source authority, and remaining acceptance gates. The commands above still only prepare/check local files; they do not publish issues.

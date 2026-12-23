@@ -1,0 +1,188 @@
+{
+  "repository": "robert-kuropkat/.github",
+  "publication_state": "Draft; not Ready/accepted",
+  "core_value_wiki": "https://github.com/robert-kuropkat/Doers-of-Stuff/wiki/Core-Values",
+  "issues": {
+    "VISION": {
+      "number": 2,
+      "url": "https://github.com/robert-kuropkat/.github/issues/2",
+      "title": "[DRAFT] Vision â€” a cohesive studio participant experience",
+      "parent_number": null
+    },
+    "MISSION": {
+      "number": 3,
+      "url": "https://github.com/robert-kuropkat/.github/issues/3",
+      "title": "[DRAFT] Mission â€” one accessible source for studio standards",
+      "parent_number": 2,
+      "native_parent_verified": true
+    },
+    "PLAN": {
+      "number": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/4",
+      "title": "[DRAFT] Plan â€” studio standards and onboarding adoption",
+      "parent_number": 3,
+      "native_parent_verified": true
+    },
+    "TRAIN-HUB-001": {
+      "number": 5,
+      "url": "https://github.com/robert-kuropkat/.github/issues/5",
+      "title": "[DRAFT] Studio Training Hub",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "TRAIN-001": {
+      "number": 6,
+      "url": "https://github.com/robert-kuropkat/.github/issues/6",
+      "title": "[DRAFT] Studio Developer Daily Workflow",
+      "parent_number": 5,
+      "native_parent_verified": true
+    },
+    "TRAIN-002": {
+      "number": 7,
+      "url": "https://github.com/robert-kuropkat/.github/issues/7",
+      "title": "[DRAFT] Studio Document Hierarchy and Traceability",
+      "parent_number": 5,
+      "native_parent_verified": true
+    },
+    "TRAIN-003": {
+      "number": 8,
+      "url": "https://github.com/robert-kuropkat/.github/issues/8",
+      "title": "[DRAFT] Studio Issue Fields and Section Reference",
+      "parent_number": 5,
+      "native_parent_verified": true
+    },
+    "TRAIN-004": {
+      "number": 9,
+      "url": "https://github.com/robert-kuropkat/.github/issues/9",
+      "title": "[DRAFT] Studio Field Implementation Register",
+      "parent_number": 5,
+      "native_parent_verified": true
+    },
+    "TRAIN-005": {
+      "number": 10,
+      "url": "https://github.com/robert-kuropkat/.github/issues/10",
+      "title": "[DRAFT] Family Studio GitHub Project Dashboards",
+      "parent_number": 5,
+      "native_parent_verified": true
+    },
+    "TRAIN-006": {
+      "number": 11,
+      "url": "https://github.com/robert-kuropkat/.github/issues/11",
+      "title": "[DRAFT] GitHub Documentation and Publication Guide",
+      "parent_number": 5,
+      "native_parent_verified": true
+    },
+    "REPO-HUB-001": {
+      "number": 12,
+      "url": "https://github.com/robert-kuropkat/.github/issues/12",
+      "title": "[DRAFT] Repository setup and studio standards",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-GUIDE-001": {
+      "number": 13,
+      "url": "https://github.com/robert-kuropkat/.github/issues/13",
+      "title": "[DRAFT] Repository naming and migration",
+      "parent_number": 12,
+      "native_parent_verified": true
+    },
+    "REPO-GUIDE-002": {
+      "number": 14,
+      "url": "https://github.com/robert-kuropkat/.github/issues/14",
+      "title": "[DRAFT] Repository import and daily Git workflow",
+      "parent_number": 12,
+      "native_parent_verified": true
+    },
+    "REPO-GUIDE-003": {
+      "number": 15,
+      "url": "https://github.com/robert-kuropkat/.github/issues/15",
+      "title": "[DRAFT] Git attributes ignore rules and game assets",
+      "parent_number": 12,
+      "native_parent_verified": true
+    },
+    "REPO-GUIDE-004": {
+      "number": 16,
+      "url": "https://github.com/robert-kuropkat/.github/issues/16",
+      "title": "[DRAFT] Repository sites builds and GitHub Pro",
+      "parent_number": 12,
+      "native_parent_verified": true
+    },
+    "REPO-GUIDE-005": {
+      "number": 17,
+      "url": "https://github.com/robert-kuropkat/.github/issues/17",
+      "title": "[DRAFT] Repository standards adoption backlog",
+      "parent_number": 12,
+      "native_parent_verified": true
+    },
+    "REPO-GUIDE-006": {
+      "number": 18,
+      "url": "https://github.com/robert-kuropkat/.github/issues/18",
+      "title": "[DRAFT] Setup on a second device",
+      "parent_number": 12,
+      "native_parent_verified": true
+    },
+    "REPO-00": {
+      "number": 19,
+      "url": "https://github.com/robert-kuropkat/.github/issues/19",
+      "title": "[TASK][DRAFT] Document and trial the repository setup process",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-01": {
+      "number": 20,
+      "url": "https://github.com/robert-kuropkat/.github/issues/20",
+      "title": "[TASK][DRAFT] Pilot attributes and asset handling",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-02": {
+      "number": 21,
+      "url": "https://github.com/robert-kuropkat/.github/issues/21",
+      "title": "[TASK][DRAFT] Accept repository remote and branch naming",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-03": {
+      "number": 22,
+      "url": "https://github.com/robert-kuropkat/.github/issues/22",
+      "title": "[TASK][DRAFT] Trial task branches and two laptop handoff",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-04": {
+      "number": 23,
+      "url": "https://github.com/robert-kuropkat/.github/issues/23",
+      "title": "[TASK][DRAFT] Inventory and plan repository renames",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-05": {
+      "number": 24,
+      "url": "https://github.com/robert-kuropkat/.github/issues/24",
+      "title": "[TASK][DRAFT] Decide code content and asset licensing",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-06": {
+      "number": 25,
+      "url": "https://github.com/robert-kuropkat/.github/issues/25",
+      "title": "[TASK][DRAFT] Define site domain and download ownership",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-07": {
+      "number": 26,
+      "url": "https://github.com/robert-kuropkat/.github/issues/26",
+      "title": "[TASK][DRAFT] Prove build and release automation within Pro limits",
+      "parent_number": 4,
+      "native_parent_verified": true
+    },
+    "REPO-08": {
+      "number": 27,
+      "url": "https://github.com/robert-kuropkat/.github/issues/27",
+      "title": "[TASK][DRAFT] Define add-on compatibility and integration",
+      "parent_number": 4,
+      "native_parent_verified": true
+    }
+  }
+}

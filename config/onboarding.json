@@ -5,45 +5,45 @@
     "stable_id": "TRAIN-HUB-001",
     "title": "Studio Training Hub",
     "source": "Studio-Onboarding.md",
-    "parent_issue_url": null,
-    "issue_url": null
+    "parent_issue_url": "https://github.com/robert-kuropkat/.github/issues/4",
+    "issue_url": "https://github.com/robert-kuropkat/.github/issues/5"
   },
   "guides": [
     {
       "stable_id": "TRAIN-001",
       "source": "Studio-Daily-Workflow.md",
       "order": 1,
-      "issue_url": null
+      "issue_url": "https://github.com/robert-kuropkat/.github/issues/6"
     },
     {
       "stable_id": "TRAIN-002",
       "source": "Studio-Hierarchy-and-Traceability.md",
       "order": 2,
-      "issue_url": null
+      "issue_url": "https://github.com/robert-kuropkat/.github/issues/7"
     },
     {
       "stable_id": "TRAIN-003",
       "source": "Studio-Fields-and-Sections.md",
       "order": 3,
-      "issue_url": null
+      "issue_url": "https://github.com/robert-kuropkat/.github/issues/8"
     },
     {
       "stable_id": "TRAIN-004",
       "source": "Studio-Field-Implementation.md",
       "order": 4,
-      "issue_url": null
+      "issue_url": "https://github.com/robert-kuropkat/.github/issues/9"
     },
     {
       "stable_id": "TRAIN-005",
       "source": "Family-Studio-Dashboards.md",
       "order": 5,
-      "issue_url": null
+      "issue_url": "https://github.com/robert-kuropkat/.github/issues/10"
     },
     {
       "stable_id": "TRAIN-006",
       "source": "Studio-GitHub-and-Publication.md",
       "order": 6,
-      "issue_url": null
+      "issue_url": "https://github.com/robert-kuropkat/.github/issues/11"
     }
   ]
 }
