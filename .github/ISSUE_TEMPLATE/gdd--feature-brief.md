@@ -10,13 +10,16 @@ assignees: ''
 # [Feature title]
 
 **ID:** [Stable ID] 
-**Engine:** 
+**Engine / version source:** [Canonical TDD tools section; record a feature-specific constraint only if needed.]
 **Status / revision / date:** [Values] 
 **Project / phase:** [Project and phase]  
 **Owner / reviewers:** [Names]  
-**Reviewers:**
 **Parent / pillar / canonical issue:** [Links] 
 **Quality level:** [Current → target]
+
+**Record class:** Document  
+**Document kind:** Feature Brief  
+**Parent contribution:** [GDD pillar and applicable mission outcome.]
 
 # Primary Goal
 
@@ -47,6 +50,8 @@ SMART and WHWWW are complementary prompts, not exact equivalents. Include feasib
 - **Assumptions:** [Unconfirmed choices.]
 
 ## Player flow
+
+[Ordered normal flow, failure/recovery paths, state changes, and feedback. Keep rationale and boundaries in the preceding section.]
 
 # Requirements
 

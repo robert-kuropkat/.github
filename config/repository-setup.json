@@ -1,0 +1,50 @@
+{
+  "schema_version": 1,
+  "wiki_base_url": "https://github.com/robert-kuropkat/Doers-of-Stuff/wiki",
+  "hub": {
+    "stable_id": "REPO-HUB-001",
+    "title": "Repository setup and studio standards",
+    "source": "Repository-Setup.md",
+    "body_file": "00_Repository_Setup_Hub.md",
+    "parent_issue_url": null,
+    "issue_url": null
+  },
+  "guides": [
+    {
+      "stable_id": "REPO-GUIDE-001",
+      "source": "Repository-Naming.md",
+      "order": 1,
+      "issue_url": null
+    },
+    {
+      "stable_id": "REPO-GUIDE-002",
+      "source": "Repository-Git-Workflow.md",
+      "order": 2,
+      "issue_url": null
+    },
+    {
+      "stable_id": "REPO-GUIDE-003",
+      "source": "Git-Attributes-and-Assets.md",
+      "order": 3,
+      "issue_url": null
+    },
+    {
+      "stable_id": "REPO-GUIDE-004",
+      "source": "Repository-Publishing.md",
+      "order": 4,
+      "issue_url": null
+    },
+    {
+      "stable_id": "REPO-GUIDE-005",
+      "source": "Repository-Setup-Backlog.md",
+      "order": 5,
+      "issue_url": null
+    },
+    {
+      "stable_id": "REPO-GUIDE-006",
+      "source": "Repository-Second-Device-Setup.md",
+      "order": 6,
+      "issue_url": null
+    }
+  ]
+}

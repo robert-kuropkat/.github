@@ -1,0 +1,3 @@
+# Generated issue bodies may contain internal wiki material. Keep them local.
+.local-output/
+__pycache__/

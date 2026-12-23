@@ -1,85 +1,79 @@
 ---
-name: _ Production Task
-about: Any task producing concrete artifacts or activities
-title: "[TASK] "
-labels: _Technical Design
+name: '_ Production Task'
+about: 'Any bounded work producing an artifact or activity'
+title: '[TASK] '
+labels: ''
 assignees: ''
 type: Task
-
 ---
 
 # Production Task
 
+Tasks are the only work items. Do not begin until the actual parent chain, relevant source revision, scope, and acceptance have passed Ready review. Use one accountable assignee and one owning parent. A body URL alone does not create that relationship.
+
 ## 1. Task Overview
 
-**Task ID:** TASK-###
+**Record class:** Task  
+**Task ID:** TASK-###  
+**Studio project / phase:** [Values]  
+**Discipline:** [Programming / Art / Music and Audio / QA / Business and Marketing / Production / Documentation]  
+**Priority / effort:** [Chosen field values or body fallback]  
+**Milestone / target date:** [Actual commitment, or unresolved with owner]
 
-**Discipline:** [Art / Audio / Programming / Design / Testing / Marketing / Multimedia / Narrative / Social Media / Other]
+**Objective and bounded outcome:** [What will exist and why it is needed.]
 
-**Objective:**
+## 2. References and Dependencies
 
-Briefly describe what needs to be accomplished and why it is needed.
+**True parent:** [Owning specification, Test Plan, art/sound/character document, or Production/Marketing Plan URL]  
+**Applicable Mission:** [URL and accepted revision]  
+**Repository Vision:** [Parentless Vision issue URL and accepted revision]  
+**Core Value reference:** [Canonical studio wiki URL; never an issue parent]  
+**Parent chain:** [Task → owning document → ... → applicable Mission → repository Vision; stop native ancestry at Vision]  
+**Parent contribution and mission rationale:** [Explain how this output serves a specific parent and mission outcome, and why that supports making someone smile.]
 
-## 2. References & Dependencies
+| Source requirement or constraint | Accepted revision | Requirement and acceptance IDs |
+| --- | --- | --- |
+| [Canonical URL] | [Revision] | [R / AC / constraint IDs] |
 
-**Parent Issue:** #
-
-**Requirements / Specifications:**
-- #
-
-**Dependencies / Prerequisites:**
-- None identified
+**Dependencies / prerequisites:** [Links, or none identified after review.]  
+**Current blocker / owner / next checkpoint:** [Specific unresolved input, accountable person, and review date; or none.]
 
 ## 3. Scope of Work
 
-**In Scope:**
-
-Describe the work required to complete this task.
-
-**Out of Scope:**
-
-Identify any work intentionally excluded, if relevant.
-
-**Implementation Notes / Approach:**
-
-Optional guidance, constraints, or suggested methods.
+**In scope:** [Bounded work.]  
+**Out of scope:** [Explicit exclusions.]  
+**Implementation notes / approach:** [Optional method, constraints, and affected systems; keep approved behavior in its source document.]
 
 ## 4. Deliverables
 
-List the expected outputs or completed activities.
+- [ ] [Observable artifact or completed activity]
 
-- [ ] Deliverable 1
-- [ ] Deliverable 2
+**Output location / destination:** [Canonical repository path, versioned asset location, build, or publication destination.]
 
-**Output Location / Destination:**
+## 5. Acceptance Criteria and Ready Review
 
-Repository path, project folder, publication platform, or other destination, as applicable.
+- [ ] [Criterion / source AC ID / repeatable verification method / expected result]
 
-## 5. Acceptance Criteria
+**Ready review:** [Reviewer / date / source revision / decision and rationale.]  
+**Traceability:** [Unchecked / Valid / Gap / Stale, with reviewed ancestor revisions.]
 
-Define observable or verifiable conditions that must be satisfied.
+- [ ] One true parent and an unbroken, relevant Mission-to-Vision issue chain; the Vision’s Core Value wiki link and alignment rationale have been reviewed.
+- [ ] Source scope accepted; bounded deliverable and measurable acceptance defined.
+- [ ] One assignee and a named reviewer; capacity and inputs available.
+- [ ] Blocking decisions resolved for this slice.
 
-- [ ] Criterion 1
-- [ ] Criterion 2
+## 6. Verification and Review
 
-## 6. Verification & Review
-
-**Verification Method:**
-
-Describe how the deliverables will be tested, reviewed, or otherwise validated.
-
-**Approval / Reviewer:**
-
-Specify a reviewer or approving role, if required.
+**Verification method / build / environment:** [Procedure, test data, build or asset version, hardware where relevant.]  
+**Approval / reviewer:** [Required person and review scope.]  
+**Acceptance decision:** [Reviewer / date / accepted or rework / criteria results / evidence and exceptions.]
 
 ## 7. Completion Notes
 
-*Complete when closing the issue.*
+**Final artifacts / links:** [Versioned source, exports, PR, and build.]  
+**Verification results:** [Criterion-level evidence.]  
+**Outstanding issues / follow-up:** [Actual Task URLs with valid parents, or none.]  
+**Closure:** [Completed after acceptance and required integration; or not planned with reason and replacement links.]  
+**Scope and source history:** [Revision / change / impact / reviewer.]
 
-**Final Artifacts / Links:**
-
-**Verification Results:**
-
-**Outstanding Issues / Follow-up:**
-
-**Additional Notes:**
+A merged PR alone does not prove acceptance. Cancelled work is not completed work. Keep Tasks as leaves; split large work into sibling Tasks under a suitable document.
