@@ -1,0 +1,28 @@
+{
+  "repository": "robert-kuropkat/boogie-woogie-woof-vn1",
+  "diagram": "docs/document-hierarchy.mmd",
+  "scope": "All VN1 issues, excluding pull requests; intended ownership, not semantic acceptance.",
+  "parents": {
+    "1": null,
+    "2": 1,
+    "3": 2,
+    "4": 3,
+    "6": 2,
+    "7": 6,
+    "8": 7,
+    "9": 7,
+    "10": 9,
+    "11": 7,
+    "12": 11,
+    "13": 22,
+    "14": 10,
+    "15": 2,
+    "16": 3,
+    "17": 16,
+    "18": 15,
+    "19": 16,
+    "20": 16,
+    "21": 15,
+    "22": 7
+  }
+}

@@ -12,6 +12,8 @@ assignees: ''
 **Stable ID:** VIS-###  
 **Repository:** [Canonical repository URL]  
 **True parent:** None; this is the repository’s sole parentless issue  
+**Informed by:** [Source issue URLs and what they contribute; None recorded if absent]  
+**Contributes to / informs:** [Affected issue URLs and purpose; references, not extra parents or blockers]  
 **Core Value reference:** [Canonical studio wiki page; never a GitHub issue]  
 **Core Value alignment:** [How this repository’s intended outcome supports making someone smile]  
 **Owner / reviewer / accepted revision:** [Values]

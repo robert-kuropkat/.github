@@ -11,6 +11,8 @@ assignees: ''
 
 **Document ID:** TDD-001  
 **True parent:** [GDD issue link — exactly one parent]  
+**Informed by:** [Source issue URLs and what they contribute; None recorded if absent]  
+**Contributes to / informs:** [Affected issue URLs and purpose; references, not extra parents or blockers]  
 **Canonical issue:** [Link]  
 **Owner / reviewers:** [Names and roles]  
 **Status / revision / reviewed date:** [Values]  

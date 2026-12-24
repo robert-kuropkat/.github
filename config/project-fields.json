@@ -1278,7 +1278,7 @@
       "stable_id": "TASK-VN1-004",
       "document_kind": null,
       "key": "VN1-OPENING-ART-TASK",
-      "parent": 7,
+      "parent": 22,
       "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/13",
       "item_id": "PVTI_lAHOAEMca84Bw89qzhUy-KI",
       "expected_values": {
@@ -1322,7 +1322,7 @@
       "stable_id": "MKT-VN1-001",
       "document_kind": "Marketing Plan",
       "key": "VN1-MARKETING-PLAN",
-      "parent": 3,
+      "parent": 2,
       "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/15",
       "item_id": "PVTI_lAHOAEMca84Bw89qzhUzgzw",
       "expected_values": {
@@ -1468,6 +1468,28 @@
       ],
       "title": "[TASK] Define product showcase features, content and layout",
       "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 22,
+      "record_class": "Document",
+      "stable_id": "ART-VN1-001",
+      "document_kind": "Art Design",
+      "key": "VN1-OPENING-ART",
+      "parent": 7,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/22",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzunw",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Art",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Opening scene Art Design",
+      "native_type_adopted": true
     }
   ],
   "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",
@@ -1566,6 +1588,10 @@
     "release_plan_issue": 16,
     "release_test_plan_issue": 17,
     "marketing_decision_task_issue": 18,
-    "release_decision_task_issue": 19
-  }
+    "release_decision_task_issue": 19,
+    "opening_art_design_issue": 22
+  },
+  "hierarchy_contracts": [
+    "vn1-hierarchy.json"
+  ]
 }

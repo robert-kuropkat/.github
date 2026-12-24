@@ -108,6 +108,22 @@ def main():
         results.append({'url':url,'record_class':w['record_class'],'stable_id':w['stable_id'],'values':vals,'configuration_errors':e,'review_gaps':g})
         if e:errors.append({'url':url,'errors':e})
         if g:gaps.append({'url':url,'gaps':g})
+    # Explicit ownership contracts guard against a wrong branch being copied into
+    # both live data and the general registration manifest. Scope only opted-in repos.
+    for relative in cfg.get('hierarchy_contracts',[]):
+        contract_path=(args.config.parent/relative).resolve()
+        if not contract_path.is_relative_to(args.config.parent.resolve()):raise ValueError('Hierarchy contract escapes config directory')
+        contract=json.loads(contract_path.read_text(encoding='utf-8'))
+        expected=contract['parents'];repo=contract['repository']
+        scoped={str(i['content']['number']):i['content'] for i in items.values() if i['content']['repository']['nameWithOwner']==repo}
+        if set(scoped)!=set(expected):errors.append({'url':'https://github.com/'+repo,'errors':['Hierarchy contract coverage differs from Project repository items']})
+        for number,issue in scoped.items():
+            if number not in expected:continue
+            parent=issue.get('parent');wanted=expected[number]
+            actual=parent['number'] if parent else None
+            if actual!=wanted or (parent and parent['repository']['nameWithOwner']!=repo):errors.append({'url':issue['url'],'errors':['Native parent differs from the explicit hierarchy contract']})
+            for header in ('Informed by','Contributes to / informs'):
+                if '**'+header+':**' not in issue['body']:errors.append({'url':issue['url'],'errors':['Missing relationship header: '+header]})
     unmapped=[{'url':u,'title':i['content']['title'],'repository':i['content']['repository']['nameWithOwner']} for u,i in items.items() if u not in lookup]
     report={'project':cfg['project']['url'],'project_issue_items':len(items),'checked':len(results),'configuration_errors':errors,'review_gap_items':len(gaps),'unmapped_items':unmapped,'items':results,'limitations':'Read-only structural/field check of registered items; unregistered Project issues are separately reported, not silently counted as normalized. Cannot approve relevance, evidence, reviewer decisions, or source acceptance. No fields/statuses changed.'}
     if args.output:

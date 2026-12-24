@@ -15,6 +15,8 @@ assignees: ''
 **Studio project / phase:** [Project / phase]  
 **Owner / reviewer:** [Accountable maintainer / reviewer]  
 **True parent:** [TDD issue URL; establish the native relationship]  
+**Informed by:** [Source issue URLs and what they contribute; None recorded if absent]  
+**Contributes to / informs:** [Affected issue URLs and purpose; references, not extra parents or blockers]  
 **Canonical issue:** [This issue URL after creation]
 
 **Parent contribution:** [Explain which parent outcome this document supports.]

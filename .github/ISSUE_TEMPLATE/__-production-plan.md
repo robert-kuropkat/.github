@@ -1,25 +1,34 @@
 ---
-name: __ Production Plan
-about: Production Plan Document
-title: Production Plan
-labels: "-Top Level Document, _Production Plan"
+name: 'Production Plan'
+about: 'Studio Production Plan with single ownership and explicit references'
+title: 'Production Plan'
+labels: 'kind:document'
 assignees: ''
-
 ---
 
-_Set the following relationships_
+**Record class:** Document  
+**Document kind:** Production Plan  
+**Stable ID:** PLAN-###  
+**True parent:** [Mission issue URL; sibling of Marketing Plan]  
+**Informed by:** [Source issue URLs and contribution; None recorded if absent]  
+**Contributes to / informs:** [Affected issue URLs and purpose; not extra parents or blockers]  
+**Owner / reviewer:** [One maintainer / named decision authority]  
+**Revision:** r1; use the canonical Project Document state field
 
-* **Parent Issue:** _Mission Statement_
-* **Blocking Issues**
-  * _High Concept_
-  * _Marketing Plan_
-  * _Game Design_
-  * _Analysis_
+Set the native parent separately. Only Task issues execute work; this document owns decisions and coordination. Body reference fields are explicit links, not native influencing relations.
 
-# Quick Links
+## Purpose and source scope
 
-_Create links for the following to serve as quick references_
+[Mission outcomes, scope, deliverables and exclusions; cross-link High Concept, design, analysis and Marketing Plan. References are not all blockers.]
 
-* _Milestones tab on Project Board_
-* _Roadmap tab on Project Board_
-* _Discussion Boards_
+## Milestones, capacity and delivery
+
+[Entry/exit gates, available capacity, dates with reviewed rationale, budget, dependencies, risks and communication. No size/priority scoring.]
+
+## Release and coordination
+
+[Owned Release Plan where useful; marketing coordination and recovery/support responsibilities. Native ownership differs from influence.]
+
+## Task register and review
+
+[Native leaf Tasks, child documents, decision/revision/reviewer records and unresolved inputs.]

@@ -1,0 +1,72 @@
+flowchart TD
+    C["Studio Core Value<br/>Wiki only; never an issue"]
+    V["Repository Vision<br/>Only parentless issue"]
+    M["Mission"]
+    A["Product and Market Analysis"]
+    P["Production Plan"]
+    MP["Marketing Plan"]
+    HC["High Concept"]
+    OP["One Page Pitch"]
+    GD["Game Design / GDD"]
+    F["Feature Briefs"]
+    TD["Technical Design / TDD"]
+    AD["Art Design"]
+    S["Sound Design"]
+    CH["Character Development Hub"]
+    CD["Character Development Sheets"]
+    IS["Infrastructure Specifications"]
+    DS["Design Specifications"]
+    TP["Technical Test Plans"]
+    R["Release Plan"]
+    RT["Release Test Plans"]
+    TA["Research Tasks"]
+    TM["Marketing / showcase-design Tasks"]
+    TPR["Production / coordination Tasks"]
+    TAR["Art Tasks"]
+    TS["Sound Tasks"]
+    TC["Character Tasks"]
+    TI["Infrastructure Tasks"]
+    TDV["Implementation Tasks"]
+    TT["Technical test Tasks"]
+    TR["Release / feasibility Tasks"]
+    TRT["Release test Tasks"]
+    TGD["Brief-authoring Tasks"]
+    C -.->|alignment reference| V
+    V --> M
+    M --> A
+    M --> P
+    M --> MP
+    M --> HC
+    HC --> OP
+    HC --> GD
+    GD --> F
+    GD --> TD
+    GD --> AD
+    GD --> S
+    GD --> CH
+    CH --> CD
+    TD --> IS
+    TD --> DS
+    TD --> TP
+    P --> R
+    R --> RT
+    A --> TA
+    MP --> TM
+    P --> TPR
+    AD --> TAR
+    S --> TS
+    CD --> TC
+    IS --> TI
+    DS --> TDV
+    TP --> TT
+    R --> TR
+    RT --> TRT
+    GD --> TGD
+    V -.->|informs| A
+    HC -.->|hypotheses| A
+    F -.->|requirements inform| TD
+    DS -.->|implements| F
+    TP -.->|verifies| F
+    AD -.->|guides| CD
+    S -.->|guides| CD
+    MP -.->|coordinates with| P

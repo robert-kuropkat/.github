@@ -24,6 +24,8 @@ Tasks are the only work items. Do not begin until the actual parent chain, relev
 ## 2. References and Dependencies
 
 **True parent:** [Owning specification, Test Plan, art/sound/character document, or Production/Marketing Plan URL]  
+**Informed by:** [Source issue URLs and what they contribute; None recorded if absent]  
+**Contributes to / informs:** [Affected issue URLs and purpose; references, not extra parents or blockers]  
 **Applicable Mission:** [URL and accepted revision]  
 **Repository Vision:** [Parentless Vision issue URL and accepted revision]  
 **Core Value reference:** [Canonical studio wiki URL; never an issue parent]  

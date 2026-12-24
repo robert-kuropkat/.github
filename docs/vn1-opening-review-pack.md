@@ -26,12 +26,12 @@ Four invitations were sent to founder-confirmed family accounts, matching their 
 
 Use line ID → observation → suggested wording → reason for dialogue feedback. Record each final disposition in the canonical brief. Review the proposed scope/endpoint, wording, and placeholders rather than treating draft publication as approval. Written-source tests can identify rework before code exists; later build cases need a real build and accepted source revision. No scene implementation, final art, generated audio, playable test result, document acceptance, or Task completion is claimed here.
 
-The current field register covers 53 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
+The current field register covers 54 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
 
 
 ## Production planning and QA ownership
 
-[Marketing Plan #15](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/15) and [Release Plan #16](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/16) are Draft child documents of Production Plan #3. Their leaf decision Tasks are #18 and #19. The [release Test Plan #17](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/17) belongs to Release. The confirmed QA contributor is primary owner of both Test Plans; Founder retains final acceptance/release authority. Private issues carry identities, proposals and decision registers. No account setup, payment, announcement, release or test execution is implied.
+[Marketing Plan #15](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/15) and [Release Plan #16](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/16) remain Draft: Marketing Plan is a direct Mission #2 child; Release Plan belongs to Production Plan #3. Their leaf decision Tasks are #18 and #19. The [release Test Plan #17](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/17) belongs to Release. The confirmed QA contributor is primary owner of both Test Plans; Founder retains final acceptance/release authority. Private issues carry identities, proposals and decision registers. No account setup, payment, announcement, release or test execution is implied.
 
 
 The founder selected a product GitHub Page as an informational marketing flyer with outbound acquisition links only: no game hosting, embedded gameplay or payment collection. Rollout is itch.io first, studio website second or alongside it, and Steam last if selected. Payment/support handling is venue-specific and remains part of the decision Tasks.
@@ -44,3 +44,6 @@ The product showcase is a first-class marketing experience: rich art, responsive
 
 
 [Task #21: Define product showcase features, content and layout](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/21) is a Marketing Plan child, separate from Astro Task #20. It covers art, animation, trailer/video, optional sound, likely single-page desktop/mobile structure, content, links and accessibility, with a content/asset matrix and annotated layout as deliverables.
+
+
+Hierarchy alignment: [Art Design #22](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/22) owns Task #13 under GDD #7. Marketing Plan #15 is directly under Mission #2. See [hierarchy audit](vn1-hierarchy-audit.md) and the shared diagram source.
