@@ -35,3 +35,6 @@ The current field register covers 51 configured items with zero structural/field
 
 
 The founder selected a product GitHub Page as an informational marketing flyer with outbound acquisition links only: no game hosting, embedded gameplay or payment collection. Rollout is itch.io first, studio website second or alongside it, and Steam last if selected. Payment/support handling is venue-specific and remains part of the decision Tasks.
+
+
+The product showcase is a first-class marketing experience: rich art, responsive design, purposeful animation and trailers may be proposed while acquisition/payment stays elsewhere. Marketing/Release Tasks own framework selection; Astro static output is the initial recommendation, with plain HTML/CSS, React and standalone Blazor WebAssembly compared in the private plans. Release Test Plan case REL-TC11 covers the site independently of the game. Final purpose/content must satisfy Pages terms; offsite transactions alone do not establish compliance.
