@@ -14,7 +14,7 @@ assignees: ''
 **Document state / revision:** Draft / r1  
 **Studio project / phase:** [Project / phase]  
 **Owner / reviewer:** [Accountable maintainer / reviewer]  
-**True parent:** [TDD issue URL; establish the native relationship]  
+**True parent:** [Owning TDD or Release Plan issue URL; establish the native relationship]  
 **Canonical issue:** [This issue URL after creation]
 
 **Parent contribution:** [Explain which parent outcome this document supports.]
@@ -24,6 +24,8 @@ This is documentation. Use linked Tasks for authoring, research, implementation,
 # Overview
 
 [Verification scope, risks, excluded cases, source requirement/specification revisions, and coverage. Test Plans and specs are sibling documents; use verifies links rather than a second parent.]
+
+The studio QA contributor is the primary Test Plan maintainer; use the confirmed account recorded for the studio/project. Founder retains final scope/technical/release approval. Plan ownership is separate from the executor of each linked Task.
 
 ## Early review and build coverage
 

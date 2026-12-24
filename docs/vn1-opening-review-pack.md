@@ -14,16 +14,24 @@ The founder requested a concrete opening brief under [Task #8](https://github.co
 | Task | Output / selected role | Current state |
 | --- | --- | --- |
 | [#8](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/8) | Brief/review pack; Founder owns final story decision and Ren'Py work | Review / Traceability Gap; source/scope/script/asset acceptance still needed |
-| [#12](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/12) | Written sound/music/SFX direction; Music and Audio contributor | Inbox / Unchecked; selected account in private issue, native assignment after accepted repository access |
-| [#13](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/13) | Visual asset/placeholder plan; Artist | Inbox / Unchecked; native assignment after accepted access |
-| [#14](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/14) | Written-source review observations; Tester | Inbox / Unchecked; native assignment after accepted access |
+| [#12](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/12) | Written sound/music/SFX direction; Music and Audio contributor | Inbox / Unchecked; selected owner natively assigned |
+| [#13](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/13) | Visual asset/placeholder plan; Artist | Inbox / Unchecked; selected owner natively assigned |
+| [#14](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/14) | Written-source review observations; Tester | Inbox / Unchecked; selected owner natively assigned |
 
 All Tasks are leaves under valid owning documents. The Test Plan is under TDD #9; sound direction is under GDD #7. Founder remains the single accountable final approver, while the whole family can contribute dialogue comments. Feedback does not imply multiple Task assignees or automatic acceptance.
 
 ## Participation and approval
 
-Four invitations were sent to founder-confirmed family accounts, matching their BWW-Demo write access. The private personal repository remains private. Personal-account collaborators receive read/write access; Project membership alone does not grant access to private issue comments. Recipient acceptance is required before claiming they can participate or have a native assignment. The private issues carry the confirmed identities and access status.
+Four invitations were sent to founder-confirmed family accounts, matching their BWW-Demo write access. The private personal repository remains private. Personal-account collaborators receive read/write access; Project membership alone does not grant access to private issue comments. All four invitations are now accepted and the selected sound/art/review Tasks have native assignees. The private issues carry the confirmed identities and access status.
 
 Use line ID → observation → suggested wording → reason for dialogue feedback. Record each final disposition in the canonical brief. Review the proposed scope/endpoint, wording, and placeholders rather than treating draft publication as approval. Written-source tests can identify rework before code exists; later build cases need a real build and accepted source revision. No scene implementation, final art, generated audio, playable test result, document acceptance, or Task completion is claimed here.
 
-The current field register covers 46 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
+The current field register covers 51 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
+
+
+## Production planning and QA ownership
+
+[Marketing Plan #15](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/15) and [Release Plan #16](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/16) are Draft child documents of Production Plan #3. Their leaf decision Tasks are #18 and #19. The [release Test Plan #17](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/17) belongs to Release. The confirmed QA contributor is primary owner of both Test Plans; Founder retains final acceptance/release authority. Private issues carry identities, proposals and decision registers. No account setup, payment, announcement, release or test execution is implied.
+
+
+The founder selected a product GitHub Page as an informational marketing flyer with outbound acquisition links only: no game hosting, embedded gameplay or payment collection. Rollout is itch.io first, studio website second or alongside it, and Steam last if selected. Payment/support handling is venue-specific and remains part of the decision Tasks.

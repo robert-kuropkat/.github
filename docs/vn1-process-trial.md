@@ -10,7 +10,7 @@ The founder selected the new visual novel repository, [boogie-woogie-woof-vn1](h
 - [Setup Task #4](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/4): Review / Traceability Gap; baseline integration is complete, formal acceptance and actual second-device results remain unresolved.
 - [High Concept #6](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/6) → [Narrative GDD #7](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/7) → [Opening-brief Task #8](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/8): the High Concept remains Draft, GDD #7 is In review, and Task #8 is Review / Gap with Founder ownership. High Concept is a native child of Mission #2. Task #8 is a leaf and has a complete native Mission-to-Vision chain.
 
-The [focused Family Studio view](https://github.com/users/robert-kuropkat/projects/15/views/5) collects VN1's seven issues using the existing canonical fields. It is private; open it in a browser signed in to the authorized account. All seven now use native Task/Document types, with matching kind labels. Stable IDs and Document kinds remain body metadata.
+The [focused Family Studio view](https://github.com/users/robert-kuropkat/projects/15/views/5) collects VN1's records using the existing canonical fields. It is private; open it in a browser signed in to the authorized account. Registered records use native Task/Document types, with matching kind labels. Stable IDs and Document kinds remain body metadata.
 
 ## Verified baseline
 
@@ -35,3 +35,8 @@ The founder wants to keep actual voice as an option without selecting a producti
 ## Opening review pack
 
 Task #8 now has a concrete proposed script, scope, asset plan, and confirmed responsibility model in GDD #7 r3. [TDD #9](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/9), [Test Plan #10](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/10), [Sound Design #11](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/11), and three bounded sound/art/review Tasks make the follow-on work explicit. See [review pack and participation status](vn1-opening-review-pack.md). Draft publication does not approve the script, scope, assets, or source revisions.
+
+
+## Marketing and release decisions
+
+The [opening/production review index](vn1-opening-review-pack.md#production-planning-and-qa-ownership) links Marketing Plan #15, Release Plan #16, release Test Plan #17 and decision Tasks #18/#19. These discuss distribution, optional support, account identity and a possible Steam edition without approving a commercial or release commitment. QA owns Test Plan maintenance; Founder retains final go/no-go.

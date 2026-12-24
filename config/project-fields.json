@@ -1314,6 +1314,116 @@
       ],
       "title": "[TASK] Compile opening-brief review observations",
       "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 15,
+      "record_class": "Document",
+      "stable_id": "MKT-VN1-001",
+      "document_kind": "Marketing Plan",
+      "key": "VN1-MARKETING-PLAN",
+      "parent": 3,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/15",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzgzw",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Business and Marketing",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Marketing Plan",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 16,
+      "record_class": "Document",
+      "stable_id": "REL-VN1-001",
+      "document_kind": "Release Plan",
+      "key": "VN1-RELEASE-PLAN",
+      "parent": 3,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/16",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzg8w",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Release Plan",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 17,
+      "record_class": "Document",
+      "stable_id": "TEST-VN1-002",
+      "document_kind": "Test Plan",
+      "key": "VN1-RELEASE-TESTPLAN",
+      "parent": 16,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/17",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzhHM",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "QA",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Release and distribution Test Plan",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 18,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-006",
+      "document_kind": null,
+      "key": "VN1-MARKETING-DECISIONS",
+      "parent": 15,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/18",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzhSg",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Business and Marketing",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Solidify Marketing Plan",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 19,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-007",
+      "document_kind": null,
+      "key": "VN1-RELEASE-DECISIONS",
+      "parent": 16,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/19",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzhaw",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Solidify Release Plan",
+      "native_type_adopted": true
     }
   ],
   "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",
@@ -1398,7 +1508,7 @@
     "setup_task_issue": 4,
     "merged_baseline": "f9c3ed89220887e20d39ef20aadb3bc835483953",
     "view_url": "https://github.com/users/robert-kuropkat/projects/15/views/5",
-    "next_gate": "Founder/family review of opening brief r3 and its scope/script/assets; accept repository invitations and sources before follow-on Tasks become Ready. Written Test Plan and sound/art/review scoping records are linked.",
+    "next_gate": "Founder/family review of opening brief and Marketing/Release decision drafts. Collaborator access accepted; Test Plans owned by QA. Source/scope review remains required before Ready.",
     "narrative_high_concept_issue": 6,
     "narrative_gdd_issue": 7,
     "next_authoring_task_issue": 8,
@@ -1407,6 +1517,11 @@
     "sound_direction_issue": 11,
     "sound_scoping_task_issue": 12,
     "visual_planning_task_issue": 13,
-    "written_review_task_issue": 14
+    "written_review_task_issue": 14,
+    "marketing_plan_issue": 15,
+    "release_plan_issue": 16,
+    "release_test_plan_issue": 17,
+    "marketing_decision_task_issue": 18,
+    "release_decision_task_issue": 19
   }
 }

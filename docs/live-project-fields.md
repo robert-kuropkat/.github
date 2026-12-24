@@ -35,7 +35,7 @@ GitHub's default Auto-add sub-issues workflow remains enabled. It enrolls childr
 
 ## Coverage and repository boundary
 
-The configured register contains the original 31-item pilot, the five-issue BWW demo ancestry trial, Decision Record #29, and the nine VN1 narrative/technical/review/scoping records: **46 registered issues**. VN1 is the current process trial; broader BWW retrofit is paused. See the [VN1 review path](vn1-process-trial.md). Auto-add also enrolled 156 unregistered demo intake issues. They are not silently counted as normalized or Ready. The complete first-pass scope and review gaps are in [the BWW report](normalization-bww-first-pass.md).
+The configured register contains the original 31-item pilot, the five-issue BWW demo ancestry trial, Decision Record #29, and the nine VN1 narrative/technical/review/scoping records and five marketing/release planning records: **51 registered issues**. VN1 is the current process trial; broader BWW retrofit is paused. See the [VN1 review path](vn1-process-trial.md). Auto-add also enrolled 156 unregistered demo intake issues. They are not silently counted as normalized or Ready. The complete first-pass scope and review gaps are in [the BWW report](normalization-bww-first-pass.md).
 
 The founder confirmed seven studio repositories: `.github`, `Doers-of-Stuff`, `boogie-woogie-woof`, `boogie-woogie-woof-demo`, `boogie-woogie-woof-vn1`, `DoS-IntroToProgramming`, and `biff-blazzor-series`. All other current repositories are personal, including previously undecided entries. A new repository requires explicit classification. The [allow-list](../config/repository-scope.json) defines the boundary; full personal/private inventory remains local. No Organization, repository transfer, rename, visibility/access, or billing change was made.
 
@@ -53,4 +53,4 @@ The validator reads live Project fields, native type/label compatibility, unique
 
 ## Early test planning in the VN1 trial
 
-The [opening review pack](vn1-opening-review-pack.md) adds an early Test Plan with explicit review/build cases and roles. GDD #7 is In review with the Founder assigned; Task #8 is Review / Gap. New source/scoping records remain Draft/Inbox until their review gates pass. Four family invitations are pending acceptance; selected owners are recorded in private source issues without pretending native assignment/access is already active.
+The [opening review pack](vn1-opening-review-pack.md) adds an early Test Plan with explicit review/build cases and roles. GDD #7 is In review with the Founder assigned; Task #8 is Review / Gap. New source/scoping records remain Draft/Inbox until their review gates pass. All four family invitations are accepted; selected contributors are natively assigned. QA is the primary owner of Test Plans; Founder retains final approval authority. Marketing and Release planning records are Draft with separate leaf decision Tasks.
