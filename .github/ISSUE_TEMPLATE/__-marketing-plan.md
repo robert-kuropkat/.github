@@ -34,3 +34,12 @@ Set the native parent separately. Only Task issues execute work; this document o
 ## Tasks and review
 
 [Native leaf Tasks, milestones/capacity, measures, revision/reviewer/decision, unknown inputs and follow-up work.]
+
+## Internationalization and localization checklist
+
+- [ ] Record language/locale candidates, audience evidence, selected/deferred decisions and native-language reviewers.
+- [ ] Separate game dialogue/UI from store/site/media translation and optional full audio; do not advertise unshipped support.
+- [ ] Specify string/source revisions, glossary/tone, fonts/glyphs, expansion/layout, image text, captions, language selection/fallback, translation ownership/rights and maintenance.
+- [ ] Coordinate locale-specific QA coverage with the primary Test Plan owner and release claims with Release Plan.
+
+Candidate languages are project-specific decisions; a shared template does not commit every studio product to the VN1 language shortlist.
