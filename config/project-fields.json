@@ -889,7 +889,8 @@
         "Status",
         "Traceability"
       ],
-      "title": "Vision Statement"
+      "title": "Vision Statement",
+      "native_type_adopted": true
     },
     {
       "repo": "boogie-woogie-woof-vn1",
@@ -910,7 +911,8 @@
         "Status",
         "Traceability"
       ],
-      "title": "Mission Statement"
+      "title": "Mission Statement",
+      "native_type_adopted": true
     },
     {
       "repo": "boogie-woogie-woof-vn1",
@@ -931,7 +933,8 @@
         "Status",
         "Traceability"
       ],
-      "title": "A Bark in the Litterbox production plan"
+      "title": "A Bark in the Litterbox production plan",
+      "native_type_adopted": true
     },
     {
       "repo": "boogie-woogie-woof-vn1",
@@ -945,14 +948,15 @@
       "item_id": "PVTI_lAHOAEMca84Bw89qzhUiKN8",
       "expected_values": {
         "Studio project": "Boogie, Woogie, Woof",
-        "Status": "Inbox",
-        "Traceability": "Unchecked",
+        "Status": "Review",
+        "Traceability": "Gap",
         "Discipline": "Programming"
       },
       "expected_clear": [
         "Document state"
       ],
-      "title": "[TASK]Generate and verify the initial RenPy baseline"
+      "title": "[TASK] Generate and verify the initial Ren’Py baseline",
+      "native_type_adopted": true
     },
     {
       "repo": ".github",
@@ -1112,6 +1116,72 @@
       ],
       "title": "Work selection and target dates — no priority or size scoring",
       "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 6,
+      "record_class": "Document",
+      "stable_id": "HC-VN1-001",
+      "document_kind": "High Concept",
+      "key": "VN1-HIGH-CONCEPT",
+      "parent": 2,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/6",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUyqFw",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "A Bark in the Litterbox — narrative high concept",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 7,
+      "record_class": "Document",
+      "stable_id": "GDD-VN1-001",
+      "document_kind": "GDD",
+      "key": "VN1-NARRATIVE-GDD",
+      "parent": 6,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/7",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUyqMU",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "VN1 narrative design and opening-scene brief",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 8,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-002",
+      "document_kind": null,
+      "key": "VN1-OPENING-BRIEF-TASK",
+      "parent": 7,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/8",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUyqVg",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Documentation",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Confirm the opening-scene brief from the Miro board",
+      "native_type_adopted": true
     }
   ],
   "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",
@@ -1139,6 +1209,14 @@
       "filter": "",
       "number": 4,
       "url": "https://github.com/users/robert-kuropkat/projects/15/views/4"
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNI1P0",
+      "name": "VN1 process trial",
+      "number": 5,
+      "layout": "TABLE_LAYOUT",
+      "filter": "repo:robert-kuropkat/boogie-woogie-woof-vn1",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/5"
     }
   ],
   "workflows": [
@@ -1179,5 +1257,18 @@
     "Effort",
     "Estimate"
   ],
-  "work_selection_policy": "Founder-directed work selection and release/deferral decisions; no priority or relative-size scores. Actual Start date and revisable reviewed Target date remain."
+  "work_selection_policy": "Founder-directed work selection and release/deferral decisions; no priority or relative-size scores. Actual Start date and revisable reviewed Target date remain.",
+  "current_process_trial": {
+    "repository": "robert-kuropkat/boogie-woogie-woof-vn1",
+    "vision_issue": 1,
+    "mission_issue": 2,
+    "plan_issue": 3,
+    "setup_task_issue": 4,
+    "merged_baseline": "f9c3ed89220887e20d39ef20aadb3bc835483953",
+    "view_url": "https://github.com/users/robert-kuropkat/projects/15/views/5",
+    "next_gate": "Review first playable handoff scope, script/visual assets, accountable executor/reviewer, and source revisions before Ready. Recorded dialogue remains optional; text-only is valid, with translations a future design consideration.",
+    "narrative_high_concept_issue": 6,
+    "narrative_gdd_issue": 7,
+    "next_authoring_task_issue": 8
+  }
 }
