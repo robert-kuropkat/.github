@@ -52,3 +52,6 @@ Hierarchy alignment: [Art Design #22](https://github.com/robert-kuropkat/boogie-
 ## Core Value, language decisions and duration testing
 
 The [Core Value wiki page](https://github.com/robert-kuropkat/Doers-of-Stuff/wiki/Core-Values) now prominently displays the existing studio statement. Marketing Plan #15 / Task #18 includes an internationalization checklist and researched language candidates; Release Plan #16 / Task #19 records storefront refund/duration research. QA-owned Test Plan #17 adds REL-TC12 speed run, REL-TC13 normal reading, REL-TC14 selected-locale checks and conditional REL-TC15 Steam launch verification; #10 cross-links opening-only rapid-advance coverage. No translation scope, prices or test results are accepted by this documentation update.
+
+
+Marketing Plan #15 MP-D09 / Task #18 now includes visual-novel duration positioning research with community bands, distinct developer claims and player-report examples, measurement caveats and first-read/all-content/skip distinctions. It sets no VN1 runtime or Task size score.
