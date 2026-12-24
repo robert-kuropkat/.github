@@ -23,7 +23,7 @@ This is documentation. Use linked Tasks for authoring, research, implementation,
 
 # Audio behavior
 
-| Source or object | Event and state | Variation / cooldown | Perspective and spatialization | Mix priority and routing |
+| Source or object | Event and state | Variation / cooldown | Perspective and spatialization | Mix behavior and routing |
 | --- | --- | --- | --- | --- |
 | [Prop or vehicle] | [Interaction, movement, idle, failure] | [Rules] | [2D / 3D / listener behavior] | [Bus and concurrency] |
 

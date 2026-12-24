@@ -31,7 +31,6 @@ _A spreadsheet or table listing every asset the game will need._
 * Description
 * Trigger conditions
 * Length
-* Priority level
 * File format
 * Implementation notes
 * Version control path

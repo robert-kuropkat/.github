@@ -5,6 +5,7 @@ This repository contains reusable issue templates and local onboarding preparati
 ## Start here
 
 - [Live Project fields, validation, and scope](docs/live-project-fields.md)
+- [Work selection and target dates: no priority or size scoring](docs/work-selection-and-dates.md)
 - [BWW normalization: first pass and remaining gaps](docs/normalization-bww-first-pass.md)
 
 - [Published issue drafts and parent register](docs/published-issue-drafts.md)

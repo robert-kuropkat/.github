@@ -6,7 +6,7 @@ After the first trial, the founder explicitly rejected P0/P1/P2 Priority and XS/
 
 Ten field definitions and their original option IDs/values, item values, and dependent view settings were captured in ignored local snapshots under `.local-output/retire-scoring-fields`. Dependent field columns/grouping/sorting were removed with the fields; the BWW and class “Prioritized backlog” views were renamed “Backlog.” All original memberships and other captured values remained unchanged. Personal Projects #1, #2, and #3 retained their field definitions, views, and captured item values unchanged. No personal repositories were normalized.
 
-Family Studio's newer Priority (Urgent/High/Medium/Low) and Effort (XS/S/M/L) are a separate pending clarification. They have not been removed or silently retained as an approved replacement. Do not recreate the retired legacy fields through a template or migration script.
+The founder subsequently confirmed removal of the newer Priority/Effort as well. All 17 studio scoring fields, including five unused numeric Estimate fields, are now retired. See [work selection and target dates](work-selection-and-dates.md) for the rationale and date-change practice; no replacement rank or size score is introduced.
 
 ## Authority and mutation boundary
 
@@ -65,3 +65,7 @@ python tools/validate_project_fields.py --require-complete --output .local-outpu
 ## Next slice
 
 Review the five-issue trial before expanding into the full Process Improvement branch. Resolve one accountable executor for Task 139, its bounded deliverable and acceptance/reviewer, and the Mission's historical schedule and source acceptance. Then classify its sibling plans and leaf Tasks, review orphan ownership, and migrate only justified values. P0/P1/P2 and XS–XL have now been retired by founder decision; no remapping review is needed for those removed fields.
+
+## Final scoring-policy clarification
+
+The founder confirmed that no priority or size concept belongs in studio planning. Decision Record #29 captures that direction and rationale. Current field coverage is 37 registered issues plus 156 unregistered intake items; earlier 36-item counts record the first trial checkpoint. All 17 scoring fields are retired, while membership, other captured values, and personal Project definitions/views remain unchanged. Policy prompts were removed from active studio templates/guides and matching published issue bodies. Historical snapshots/comments retain what existed before the decision.

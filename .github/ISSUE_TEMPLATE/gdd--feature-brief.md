@@ -55,11 +55,11 @@ SMART and WHWWW are complementary prompts, not exact equivalents. Include feasib
 
 # Requirements
 
-Use stable IDs and one independently testable response per requirement where practical. State priority explicitly; Secondary does not automatically mean optional. Game-EARS: When [event], while [context], the [system] shall [response]. Keep rationale separate. Use While for state rules, If for unwanted conditions, and Where for optional capabilities.
+Use stable IDs and one independently testable response per requirement where practical. State accepted scope explicitly; Secondary does not automatically mean optional. Game-EARS: When [event], while [context], the [system] shall [response]. Keep rationale separate. Use While for state rules, If for unwanted conditions, and Where for optional capabilities.
 
 ## Primary
 
-**R-00 [priority] — Requirement:** [The system shall / Game-EARS behavior.]
+**R-00 — Requirement:** [The system shall / Game-EARS behavior.]
 
 **Rationale:** [How this supports the user story.]
 
@@ -67,21 +67,21 @@ Use stable IDs and one independently testable response per requirement where pra
 
 ## Secondary
 
-| ID / priority | Requirement | Rationale |
+| ID | Requirement | Rationale |
 | -- | -- | -- |
-| R-01 / [priority] | [Behavior.] | [Intent.] |
+| R-01 | [Behavior.] | [Intent.] |
 
 ## Feedback
 
-| ID / priority | Requirement | Rationale |
+| ID | Requirement | Rationale |
 | -- | -- | -- |
-| R-02 / [priority] | [Visible, audible, tactile, accessible feedback.] | [Intent.] |
+| R-02 | [Visible, audible, tactile, accessible feedback.] | [Intent.] |
 
 ## Environmental
 
-| ID / priority | Requirement | Rationale |
+| ID | Requirement | Rationale |
 | -- | -- | -- |
-| R-03 / [priority] | [Platform/state/interruption behavior.] | [Intent.] |
+| R-03 | [Platform/state/interruption behavior.] | [Intent.] |
 
 # Designer Notes
 
@@ -132,7 +132,7 @@ Check against evidence for the brief; these boxes do not report implementation c
 - [ ] Concise — [No unnecessary repetition or hidden requirements.]
 - [ ] Feasible — [Capacity and technical evidence support delivery.]
 - [ ] Necessary — [Each requirement supports the agreed outcome.]
-- [ ] Prioritized — [Priority and deferrals are explicit.]
+- [ ] Scoped — [Release inclusion, exclusions, and deferral decisions are explicit.]
 - [ ] Unambiguous — [Terms, triggers, states, and boundaries have one interpretation.]
 - [ ] Verifiable — [Each required behavior has a measurable pass/fail method.]
 - [ ] Consistent — [No conflict internally or with referenced documents.]

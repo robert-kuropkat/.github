@@ -18,6 +18,7 @@ def main():
     fields='fieldValues(first:50){nodes{... on ProjectV2ItemFieldSingleSelectValue{name field{... on ProjectV2FieldCommon{name}}} ... on ProjectV2ItemFieldDateValue{date field{... on ProjectV2FieldCommon{name}}}}}'
     q='''query($id:ID!,$after:String){
       node(id:$id){... on ProjectV2{
+        fields(first:50){nodes{... on ProjectV2FieldCommon{name}}}
         items(first:100,after:$after){
           pageInfo{hasNextPage endCursor}
           nodes{id FIELD_VALUES content{... on Issue{
@@ -28,15 +29,19 @@ def main():
         }
       }}
     }'''.replace('FIELD_VALUES',fields)
-    items={};cursor=None
+    items={};cursor=None;active_fields=set()
     while True:
-        page=gql(q,{'id':cfg['project']['id'],'after':cursor})['node']['items']
+        node=gql(q,{'id':cfg['project']['id'],'after':cursor})['node']
+        active_fields.update(f['name'] for f in node['fields']['nodes'])
+        page=node['items']
         for i in page['nodes']:
             content=i.get('content') or {}
             if content.get('url'):items[content['url']]=i
         if not page['pageInfo']['hasNextPage']:break
         cursor=page['pageInfo']['endCursor']
     errors=[];gaps=[];seen=set();results=[]
+    forbidden=active_fields & set(cfg.get('retired_planning_fields',[]))
+    if forbidden:errors.append({'url':cfg['project']['url'],'errors':['Retired scoring fields must not be recreated: '+', '.join(sorted(forbidden))]})
     lookup={w['url']:w for w in cfg['items']}
     for w in cfg['items']:
         url=w['url'];e=[];g=[]

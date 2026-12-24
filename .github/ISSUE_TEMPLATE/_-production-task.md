@@ -17,7 +17,6 @@ Tasks are the only work items. Do not begin until the actual parent chain, relev
 **Task ID:** TASK-###  
 **Studio project / phase:** [Values]  
 **Discipline:** [Programming / Art / Music and Audio / QA / Business and Marketing / Production / Documentation]  
-**Priority / effort:** [Chosen field values or body fallback]  
 **Milestone / target date:** [Actual commitment, or unresolved with owner]
 
 **Objective and bounded outcome:** [What will exist and why it is needed.]

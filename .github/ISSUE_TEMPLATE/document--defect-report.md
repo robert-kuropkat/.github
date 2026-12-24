@@ -23,7 +23,7 @@ This is documentation. Use linked Tasks for authoring, research, implementation,
 
 # Observed and expected behavior
 
-[Actual result, expected requirement/criterion, player impact, and severity. Priority is a separate scheduling decision.]
+[Actual result, expected requirement/criterion, player impact, severity, and the decision about whether work is being undertaken.]
 
 ## Reproduction and evidence
 

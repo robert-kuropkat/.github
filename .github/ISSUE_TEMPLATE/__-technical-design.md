@@ -94,9 +94,9 @@ Keep feature-specific state machines and algorithms in child Design Specs.
 
 Feature Briefs remain authoritative for player-facing requirements. Use `TC-xx` for shared technical constraints, with rationale and verification. Use Game-EARS phrasing when an event or state makes the behavior clearer. Do not invent numeric budgets merely to fill the table.
 
-| ID / priority | Constraint | Rationale / source | Measurement conditions and pass criterion | Owner / state |
+| ID | Constraint | Rationale / source | Measurement conditions and pass criterion | Owner / state |
 | -- | -- | -- | -- | -- |
-| [TC-01 / Must] | [Observable technical rule] | [FB / platform / decision link] | [Procedure, units, boundaries, build/hardware] | [Name / proposed or accepted] |
+| [TC-01] | [Observable technical rule] | [FB / platform / decision link] | [Procedure, units, boundaries, build/hardware] | [Name / proposed or accepted] |
 
 Consider frame time, event timing, memory, loading, supported devices, accessibility integration, save reliability, and recovery as relevant. Distinguish software event timing from physical end-to-end latency. Cross-cutting budgets must identify who allocates and maintains them.
 
@@ -202,7 +202,7 @@ The entire game architecture need not be finished to develop the first slice. Ma
 - [ ] Concise
 - [ ] Feasible
 - [ ] Necessary
-- [ ] Prioritized
+- [ ] Scoped
 - [ ] Unambiguous
 - [ ] Verifiable
 - [ ] Consistent

@@ -31,3 +31,7 @@ The initial issue drafts are now published with actual parent links. See the [pu
 ## Repository labels are a separate setup step
 
 Copy reviewed label definitions after GitHub repository creation and before seeding issues. Git clone and shared templates do not transfer them. The [setup guide](https://github.com/robert-kuropkat/Doers-of-Stuff/wiki/Repository-Setup#step-1a-copy-and-review-repository-labels) includes the demo-to-VN1 command, source selection, conflict checks, and the no-force default. Shared labels and product labels need normalization before either repository is treated as a complete studio baseline.
+
+## Project template defaults
+
+Do not adopt Priority, Size, Effort, or numeric work-estimate fields from a GitHub Project template. Remove these defaults when setting up a studio Project and do not recreate their scores as labels. Use the [work selection and target date policy](work-selection-and-dates.md). Personal repositories and their independent workflows remain outside studio normalization.

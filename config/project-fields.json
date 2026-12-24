@@ -255,68 +255,6 @@
         }
       ]
     },
-    "Priority": {
-      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3M",
-      "name": "Priority",
-      "dataType": "SINGLE_SELECT",
-      "options": [
-        {
-          "id": "798e6b71",
-          "name": "Urgent",
-          "color": "GRAY",
-          "description": "Urgent"
-        },
-        {
-          "id": "d6a485c1",
-          "name": "High",
-          "color": "GRAY",
-          "description": "High"
-        },
-        {
-          "id": "207cb885",
-          "name": "Medium",
-          "color": "GRAY",
-          "description": "Medium"
-        },
-        {
-          "id": "14c98b13",
-          "name": "Low",
-          "color": "GRAY",
-          "description": "Low"
-        }
-      ]
-    },
-    "Effort": {
-      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3Q",
-      "name": "Effort",
-      "dataType": "SINGLE_SELECT",
-      "options": [
-        {
-          "id": "b76900f4",
-          "name": "XS",
-          "color": "GRAY",
-          "description": "XS"
-        },
-        {
-          "id": "28dd43e6",
-          "name": "S",
-          "color": "GRAY",
-          "description": "S"
-        },
-        {
-          "id": "87866d8f",
-          "name": "M",
-          "color": "GRAY",
-          "description": "M"
-        },
-        {
-          "id": "dd7bf267",
-          "name": "L",
-          "color": "GRAY",
-          "description": "L"
-        }
-      ]
-    },
     "Traceability": {
       "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3U",
       "name": "Traceability",
@@ -747,7 +685,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "High",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Documentation"
@@ -770,7 +707,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "High",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Programming"
@@ -793,7 +729,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "High",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Production"
@@ -816,7 +751,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "High",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Programming"
@@ -839,7 +773,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "Medium",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Production"
@@ -862,7 +795,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "High",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Business and Marketing"
@@ -885,7 +817,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "Medium",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Business and Marketing"
@@ -908,7 +839,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "Medium",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Programming"
@@ -931,7 +861,6 @@
       "expected_values": {
         "Studio project": "Studio Operations",
         "Phase": "Shared",
-        "Priority": "High",
         "Status": "Inbox",
         "Traceability": "Unchecked",
         "Discipline": "Programming"
@@ -1160,6 +1089,29 @@
       ],
       "title": "Explore AI for Business Analysis",
       "native_type_adopted": true
+    },
+    {
+      "repo": ".github",
+      "number": 29,
+      "record_class": "Document",
+      "stable_id": "DEC-COMMON-001",
+      "document_kind": "Decision Record",
+      "key": "NO-SCORING-DECISION",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/29",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUitHg",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Discipline": "Production",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Work selection and target dates — no priority or size scoring",
+      "native_type_adopted": true
     }
   ],
   "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",
@@ -1220,5 +1172,12 @@
       "name": "Pull request merged",
       "enabled": false
     }
-  ]
+  ],
+  "retired_planning_fields": [
+    "Priority",
+    "Size",
+    "Effort",
+    "Estimate"
+  ],
+  "work_selection_policy": "Founder-directed work selection and release/deferral decisions; no priority or relative-size scores. Actual Start date and revisable reviewed Target date remain."
 }
