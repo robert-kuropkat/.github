@@ -1,0 +1,1110 @@
+{
+  "schema_version": 1,
+  "owner": "robert-kuropkat",
+  "project": {
+    "id": "PVT_kwHOAEMca84Bw89q",
+    "number": 15,
+    "title": "Family Studio",
+    "url": "https://github.com/users/robert-kuropkat/projects/15",
+    "public": false
+  },
+  "authority": "Project fields; Stable ID and Document kind in issue bodies; kind labels for record class",
+  "fields": {
+    "Title": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1M",
+      "name": "Title",
+      "dataType": "TITLE"
+    },
+    "Assignees": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1Q",
+      "name": "Assignees",
+      "dataType": "ASSIGNEES"
+    },
+    "Status": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M1U",
+      "name": "Status",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "fd78e6bb",
+          "name": "Inbox",
+          "color": "GRAY",
+          "description": "Inbox"
+        },
+        {
+          "id": "13c352c0",
+          "name": "Ready",
+          "color": "GRAY",
+          "description": "Ready"
+        },
+        {
+          "id": "75337353",
+          "name": "In progress",
+          "color": "GRAY",
+          "description": "In progress"
+        },
+        {
+          "id": "a4adef63",
+          "name": "Blocked",
+          "color": "GRAY",
+          "description": "Blocked"
+        },
+        {
+          "id": "b46afb96",
+          "name": "Review",
+          "color": "GRAY",
+          "description": "Review"
+        },
+        {
+          "id": "206322a2",
+          "name": "Done",
+          "color": "GRAY",
+          "description": "Done"
+        },
+        {
+          "id": "7ddd3a73",
+          "name": "Cancelled",
+          "color": "GRAY",
+          "description": "Cancelled"
+        }
+      ]
+    },
+    "Labels": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1Y",
+      "name": "Labels",
+      "dataType": "LABELS"
+    },
+    "Linked pull requests": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1c",
+      "name": "Linked pull requests",
+      "dataType": "LINKED_PULL_REQUESTS"
+    },
+    "Milestone": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1g",
+      "name": "Milestone",
+      "dataType": "MILESTONE"
+    },
+    "Repository": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1k",
+      "name": "Repository",
+      "dataType": "REPOSITORY"
+    },
+    "Reviewers": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1s",
+      "name": "Reviewers",
+      "dataType": "REVIEWERS"
+    },
+    "Parent issue": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M1w",
+      "name": "Parent issue",
+      "dataType": "PARENT_ISSUE"
+    },
+    "Sub-issues progress": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M10",
+      "name": "Sub-issues progress",
+      "dataType": "SUB_ISSUES_PROGRESS"
+    },
+    "Created": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M14",
+      "name": "Created",
+      "dataType": "CREATED"
+    },
+    "Updated": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M18",
+      "name": "Updated",
+      "dataType": "UPDATED"
+    },
+    "Closed": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M2A",
+      "name": "Closed",
+      "dataType": "CLOSED"
+    },
+    "Document state": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M2E",
+      "name": "Document state",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "3211e6b2",
+          "name": "Draft",
+          "color": "GRAY",
+          "description": "Draft"
+        },
+        {
+          "id": "694bfa67",
+          "name": "In review",
+          "color": "GRAY",
+          "description": "In review"
+        },
+        {
+          "id": "d5a8e0d1",
+          "name": "Accepted",
+          "color": "GRAY",
+          "description": "Accepted"
+        },
+        {
+          "id": "8d92793e",
+          "name": "Superseded",
+          "color": "GRAY",
+          "description": "Superseded"
+        }
+      ]
+    },
+    "Studio project": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3A",
+      "name": "Studio project",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "ee9a7d0a",
+          "name": "Studio Operations",
+          "color": "GRAY",
+          "description": "Studio Operations"
+        },
+        {
+          "id": "5b91c262",
+          "name": "Boogie, Woogie, Woof",
+          "color": "GRAY",
+          "description": "Boogie, Woogie, Woof"
+        }
+      ]
+    },
+    "Phase": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3E",
+      "name": "Phase",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "c8475fcc",
+          "name": "Concept",
+          "color": "GRAY",
+          "description": "Concept"
+        },
+        {
+          "id": "296eba80",
+          "name": "Demo",
+          "color": "GRAY",
+          "description": "Demo"
+        },
+        {
+          "id": "c93ec132",
+          "name": "Final",
+          "color": "GRAY",
+          "description": "Final"
+        },
+        {
+          "id": "fb2bc1cc",
+          "name": "Post launch",
+          "color": "GRAY",
+          "description": "Post launch"
+        },
+        {
+          "id": "55f8cf48",
+          "name": "Shared",
+          "color": "GRAY",
+          "description": "Shared"
+        }
+      ]
+    },
+    "Discipline": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3I",
+      "name": "Discipline",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "2468fa5d",
+          "name": "Programming",
+          "color": "GRAY",
+          "description": "Programming"
+        },
+        {
+          "id": "cb3c955a",
+          "name": "Art",
+          "color": "GRAY",
+          "description": "Art"
+        },
+        {
+          "id": "6684855d",
+          "name": "Music and Audio",
+          "color": "GRAY",
+          "description": "Music and Audio"
+        },
+        {
+          "id": "52fafd1e",
+          "name": "QA",
+          "color": "GRAY",
+          "description": "QA"
+        },
+        {
+          "id": "547d8102",
+          "name": "Business and Marketing",
+          "color": "GRAY",
+          "description": "Business and Marketing"
+        },
+        {
+          "id": "82822cdf",
+          "name": "Production",
+          "color": "GRAY",
+          "description": "Production"
+        },
+        {
+          "id": "a0b61272",
+          "name": "Documentation",
+          "color": "GRAY",
+          "description": "Documentation"
+        }
+      ]
+    },
+    "Priority": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3M",
+      "name": "Priority",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "798e6b71",
+          "name": "Urgent",
+          "color": "GRAY",
+          "description": "Urgent"
+        },
+        {
+          "id": "d6a485c1",
+          "name": "High",
+          "color": "GRAY",
+          "description": "High"
+        },
+        {
+          "id": "207cb885",
+          "name": "Medium",
+          "color": "GRAY",
+          "description": "Medium"
+        },
+        {
+          "id": "14c98b13",
+          "name": "Low",
+          "color": "GRAY",
+          "description": "Low"
+        }
+      ]
+    },
+    "Effort": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3Q",
+      "name": "Effort",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "b76900f4",
+          "name": "XS",
+          "color": "GRAY",
+          "description": "XS"
+        },
+        {
+          "id": "28dd43e6",
+          "name": "S",
+          "color": "GRAY",
+          "description": "S"
+        },
+        {
+          "id": "87866d8f",
+          "name": "M",
+          "color": "GRAY",
+          "description": "M"
+        },
+        {
+          "id": "dd7bf267",
+          "name": "L",
+          "color": "GRAY",
+          "description": "L"
+        }
+      ]
+    },
+    "Traceability": {
+      "id": "PVTSSF_lAHOAEMca84Bw89qzhu3M3U",
+      "name": "Traceability",
+      "dataType": "SINGLE_SELECT",
+      "options": [
+        {
+          "id": "e1a4e322",
+          "name": "Unchecked",
+          "color": "GRAY",
+          "description": "Unchecked"
+        },
+        {
+          "id": "e8319c69",
+          "name": "Valid",
+          "color": "GRAY",
+          "description": "Valid"
+        },
+        {
+          "id": "41a805e8",
+          "name": "Gap",
+          "color": "GRAY",
+          "description": "Gap"
+        },
+        {
+          "id": "c2c9953b",
+          "name": "Stale",
+          "color": "GRAY",
+          "description": "Stale"
+        }
+      ]
+    },
+    "Start date": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M4Q",
+      "name": "Start date",
+      "dataType": "DATE"
+    },
+    "Target date": {
+      "id": "PVTF_lAHOAEMca84Bw89qzhu3M4U",
+      "name": "Target date",
+      "dataType": "DATE"
+    }
+  },
+  "items": [
+    {
+      "repo": ".github",
+      "number": 2,
+      "record_class": "Document",
+      "stable_id": "VIS-COMMON-001",
+      "document_kind": "Vision",
+      "key": "VISION",
+      "parent": null,
+      "url": "https://github.com/robert-kuropkat/.github/issues/2",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiIx0",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Vision — a cohesive studio participant experience"
+    },
+    {
+      "repo": ".github",
+      "number": 3,
+      "record_class": "Document",
+      "stable_id": "MIS-COMMON-001",
+      "document_kind": "Mission",
+      "key": "MISSION",
+      "parent": 2,
+      "url": "https://github.com/robert-kuropkat/.github/issues/3",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI0U",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Mission — one accessible source for studio standards"
+    },
+    {
+      "repo": ".github",
+      "number": 4,
+      "record_class": "Document",
+      "stable_id": "PLAN-COMMON-001",
+      "document_kind": "Production Plan",
+      "key": "PLAN",
+      "parent": 3,
+      "url": "https://github.com/robert-kuropkat/.github/issues/4",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI1o",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Plan — studio standards and onboarding adoption"
+    },
+    {
+      "repo": ".github",
+      "number": 5,
+      "record_class": "Document",
+      "stable_id": "TRAIN-HUB-001",
+      "document_kind": "Training Hub",
+      "key": "TRAIN-HUB-001",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/5",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI24",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Studio Training Hub"
+    },
+    {
+      "repo": ".github",
+      "number": 6,
+      "record_class": "Document",
+      "stable_id": "TRAIN-001",
+      "document_kind": "Training Guide",
+      "key": "TRAIN-001",
+      "parent": 5,
+      "url": "https://github.com/robert-kuropkat/.github/issues/6",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI5A",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Studio Developer Daily Workflow"
+    },
+    {
+      "repo": ".github",
+      "number": 7,
+      "record_class": "Document",
+      "stable_id": "TRAIN-002",
+      "document_kind": "Training Guide",
+      "key": "TRAIN-002",
+      "parent": 5,
+      "url": "https://github.com/robert-kuropkat/.github/issues/7",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI5E",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Studio Document Hierarchy and Traceability"
+    },
+    {
+      "repo": ".github",
+      "number": 8,
+      "record_class": "Document",
+      "stable_id": "TRAIN-003",
+      "document_kind": "Training Guide",
+      "key": "TRAIN-003",
+      "parent": 5,
+      "url": "https://github.com/robert-kuropkat/.github/issues/8",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI5M",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Studio Issue Fields and Section Reference"
+    },
+    {
+      "repo": ".github",
+      "number": 9,
+      "record_class": "Document",
+      "stable_id": "TRAIN-004",
+      "document_kind": "Training Guide",
+      "key": "TRAIN-004",
+      "parent": 5,
+      "url": "https://github.com/robert-kuropkat/.github/issues/9",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI5Y",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Studio Field Implementation Register"
+    },
+    {
+      "repo": ".github",
+      "number": 10,
+      "record_class": "Document",
+      "stable_id": "TRAIN-005",
+      "document_kind": "Training Guide",
+      "key": "TRAIN-005",
+      "parent": 5,
+      "url": "https://github.com/robert-kuropkat/.github/issues/10",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI5k",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Family Studio GitHub Project Dashboards"
+    },
+    {
+      "repo": ".github",
+      "number": 11,
+      "record_class": "Document",
+      "stable_id": "TRAIN-006",
+      "document_kind": "Training Guide",
+      "key": "TRAIN-006",
+      "parent": 5,
+      "url": "https://github.com/robert-kuropkat/.github/issues/11",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI5s",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "GitHub Documentation and Publication Guide"
+    },
+    {
+      "repo": ".github",
+      "number": 12,
+      "record_class": "Document",
+      "stable_id": "REPO-HUB-001",
+      "document_kind": "Documentation Hub",
+      "key": "REPO-HUB-001",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/12",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI3E",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Repository setup and studio standards"
+    },
+    {
+      "repo": ".github",
+      "number": 13,
+      "record_class": "Document",
+      "stable_id": "REPO-GUIDE-001",
+      "document_kind": "Training Guide",
+      "key": "REPO-GUIDE-001",
+      "parent": 12,
+      "url": "https://github.com/robert-kuropkat/.github/issues/13",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI5o",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Repository naming and migration"
+    },
+    {
+      "repo": ".github",
+      "number": 14,
+      "record_class": "Document",
+      "stable_id": "REPO-GUIDE-002",
+      "document_kind": "Training Guide",
+      "key": "REPO-GUIDE-002",
+      "parent": 12,
+      "url": "https://github.com/robert-kuropkat/.github/issues/14",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI50",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Repository import and daily Git workflow"
+    },
+    {
+      "repo": ".github",
+      "number": 15,
+      "record_class": "Document",
+      "stable_id": "REPO-GUIDE-003",
+      "document_kind": "Training Guide",
+      "key": "REPO-GUIDE-003",
+      "parent": 12,
+      "url": "https://github.com/robert-kuropkat/.github/issues/15",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI58",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Git attributes ignore rules and game assets"
+    },
+    {
+      "repo": ".github",
+      "number": 16,
+      "record_class": "Document",
+      "stable_id": "REPO-GUIDE-004",
+      "document_kind": "Training Guide",
+      "key": "REPO-GUIDE-004",
+      "parent": 12,
+      "url": "https://github.com/robert-kuropkat/.github/issues/16",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI6A",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Repository sites builds and GitHub Pro"
+    },
+    {
+      "repo": ".github",
+      "number": 17,
+      "record_class": "Document",
+      "stable_id": "REPO-GUIDE-005",
+      "document_kind": "Training Guide",
+      "key": "REPO-GUIDE-005",
+      "parent": 12,
+      "url": "https://github.com/robert-kuropkat/.github/issues/17",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI6I",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Repository standards adoption backlog"
+    },
+    {
+      "repo": ".github",
+      "number": 18,
+      "record_class": "Document",
+      "stable_id": "REPO-GUIDE-006",
+      "document_kind": "Training Guide",
+      "key": "REPO-GUIDE-006",
+      "parent": 12,
+      "url": "https://github.com/robert-kuropkat/.github/issues/18",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI6M",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Document state": "Draft",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Setup on a second device"
+    },
+    {
+      "repo": ".github",
+      "number": 19,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-001",
+      "document_kind": null,
+      "key": "REPO-00",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/19",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI3M",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "High",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Documentation"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Document and trial the repository setup process"
+    },
+    {
+      "repo": ".github",
+      "number": 20,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-002",
+      "document_kind": null,
+      "key": "REPO-01",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/20",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI3Y",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "High",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Programming"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Pilot attributes and asset handling"
+    },
+    {
+      "repo": ".github",
+      "number": 21,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-003",
+      "document_kind": null,
+      "key": "REPO-02",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/21",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI3k",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "High",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Accept repository remote and branch naming"
+    },
+    {
+      "repo": ".github",
+      "number": 22,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-004",
+      "document_kind": null,
+      "key": "REPO-03",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/22",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI3w",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "High",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Programming"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Trial task branches and two laptop handoff"
+    },
+    {
+      "repo": ".github",
+      "number": 23,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-005",
+      "document_kind": null,
+      "key": "REPO-04",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/23",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI30",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "Medium",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Inventory and plan repository renames"
+    },
+    {
+      "repo": ".github",
+      "number": 24,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-006",
+      "document_kind": null,
+      "key": "REPO-05",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/24",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI4A",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "High",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Business and Marketing"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Decide code content and asset licensing"
+    },
+    {
+      "repo": ".github",
+      "number": 25,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-007",
+      "document_kind": null,
+      "key": "REPO-06",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/25",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI4E",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "Medium",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Business and Marketing"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Define site domain and download ownership"
+    },
+    {
+      "repo": ".github",
+      "number": 26,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-008",
+      "document_kind": null,
+      "key": "REPO-07",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/26",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI4M",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "Medium",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Programming"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Prove build and release automation within Pro limits"
+    },
+    {
+      "repo": ".github",
+      "number": 27,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-009",
+      "document_kind": null,
+      "key": "REPO-08",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/27",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiI4U",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Priority": "High",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Programming"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Define add-on compatibility and integration"
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 1,
+      "record_class": "Document",
+      "stable_id": "VIS-VN1-001",
+      "document_kind": "Vision",
+      "key": "VN1-1",
+      "parent": null,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/1",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiKJ8",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Document state": "Draft",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Vision Statement"
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 2,
+      "record_class": "Document",
+      "stable_id": "MIS-VN1-001",
+      "document_kind": "Mission",
+      "key": "VN1-2",
+      "parent": 1,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/2",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiKL4",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Document state": "Draft",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Mission Statement"
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 3,
+      "record_class": "Document",
+      "stable_id": "PLAN-VN1-001",
+      "document_kind": "Production Plan",
+      "key": "VN1-3",
+      "parent": 2,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/3",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiKM4",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Document state": "Draft",
+        "Discipline": "Production"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "A Bark in the Litterbox production plan"
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 4,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-001",
+      "document_kind": null,
+      "key": "VN1-4",
+      "parent": 3,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/4",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiKN8",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Status": "Inbox",
+        "Traceability": "Unchecked",
+        "Discipline": "Programming"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK]Generate and verify the initial RenPy baseline"
+    },
+    {
+      "repo": ".github",
+      "number": 28,
+      "record_class": "Task",
+      "stable_id": "TASK-COMMON-010",
+      "document_kind": null,
+      "key": "NORMALIZATION",
+      "parent": 4,
+      "url": "https://github.com/robert-kuropkat/.github/issues/28",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUiMcE",
+      "expected_values": {
+        "Studio project": "Studio Operations",
+        "Phase": "Shared",
+        "Discipline": "Production",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Normalize studio issue metadata within the approved repository scope"
+    }
+  ],
+  "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",
+  "views": [
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNISeU",
+      "name": "Studio Tasks",
+      "layout": "BOARD_LAYOUT",
+      "filter": "label:kind:task is:open",
+      "number": 2,
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/2"
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNISeY",
+      "name": "Document Review",
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:kind:document",
+      "number": 3,
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/3"
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNISec",
+      "name": "All Studio Records",
+      "layout": "TABLE_LAYOUT",
+      "filter": "",
+      "number": 4,
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/4"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "PWF_lAHOAEMca84Bw89qzghlKLk",
+      "name": "Auto-add sub-issues to project",
+      "enabled": true
+    },
+    {
+      "id": "PWF_lAHOAEMca84Bw89qzghlKLg",
+      "name": "Auto-close issue",
+      "enabled": false
+    },
+    {
+      "id": "PWF_lAHOAEMca84Bw89qzghlKLs",
+      "name": "Item added to project",
+      "enabled": false
+    },
+    {
+      "id": "PWF_lAHOAEMca84Bw89qzghlKLY",
+      "name": "Item closed",
+      "enabled": false
+    },
+    {
+      "id": "PWF_lAHOAEMca84Bw89qzghlKLo",
+      "name": "Pull request linked to issue",
+      "enabled": false
+    },
+    {
+      "id": "PWF_lAHOAEMca84Bw89qzghlKLc",
+      "name": "Pull request merged",
+      "enabled": false
+    }
+  ]
+}

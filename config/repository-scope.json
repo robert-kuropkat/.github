@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "owner": "robert-kuropkat",
+  "authority": "Founder confirmed studio list; every other current repository is personal, including previously undecided entries. New repositories require explicit classification.",
+  "canonical_studio_project": "https://github.com/users/robert-kuropkat/projects/15",
+  "repositories": [
+    {
+      "name": ".github",
+      "scope": "studio"
+    },
+    {
+      "name": "boogie-woogie-woof-vn1",
+      "scope": "studio"
+    },
+    {
+      "name": "DoS-IntroToProgramming",
+      "scope": "studio"
+    },
+    {
+      "name": "Doers-of-Stuff",
+      "scope": "studio"
+    },
+    {
+      "name": "boogie-woogie-woof-demo",
+      "scope": "studio"
+    },
+    {
+      "name": "boogie-woogie-woof",
+      "scope": "studio"
+    },
+    {
+      "name": "biff-blazzor-series",
+      "scope": "studio"
+    }
+  ],
+  "personal_policy": "Do not apply studio fields, hierarchy, workflow, naming or migration by default. No ownership transfers or repository renames are authorized by classification.",
+  "default_for_other_current_repositories": "personal",
+  "new_repository_policy": "Explicit founder classification required; do not automatically enroll new repositories."
+}

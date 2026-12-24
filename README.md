@@ -4,6 +4,8 @@ This repository contains reusable issue templates and local onboarding preparati
 
 ## Start here
 
+- [Live Project fields, validation, and scope](docs/live-project-fields.md)
+
 - [Published issue drafts and parent register](docs/published-issue-drafts.md)
 
 - Studio wiki: [Developer onboarding](https://github.com/robert-kuropkat/Doers-of-Stuff/wiki/Studio-Onboarding)
