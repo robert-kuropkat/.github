@@ -26,7 +26,7 @@ Four invitations were sent to founder-confirmed family accounts, matching their 
 
 Use line ID → observation → suggested wording → reason for dialogue feedback. Record each final disposition in the canonical brief. Review the proposed scope/endpoint, wording, and placeholders rather than treating draft publication as approval. Written-source tests can identify rework before code exists; later build cases need a real build and accepted source revision. No scene implementation, final art, generated audio, playable test result, document acceptance, or Task completion is claimed here.
 
-The current field register covers 51 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
+The current field register covers 52 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
 
 
 ## Production planning and QA ownership
@@ -38,3 +38,6 @@ The founder selected a product GitHub Page as an informational marketing flyer w
 
 
 The product showcase is a first-class marketing experience: rich art, responsive design, purposeful animation and trailers may be proposed while acquisition/payment stays elsewhere. Marketing/Release Tasks own framework selection; Astro static output is the initial recommendation, with plain HTML/CSS, React and standalone Blazor WebAssembly compared in the private plans. Release Test Plan case REL-TC11 covers the site independently of the game. Final purpose/content must satisfy Pages terms; offsite transactions alone do not establish compliance.
+
+
+[Task #20: Review Astro and adopt it if suitable](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/20) belongs to Release Plan #16 and is assigned to the Founder. It records the framework decision before separate production website implementation.

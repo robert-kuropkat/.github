@@ -1424,6 +1424,28 @@
       ],
       "title": "[TASK] Solidify Release Plan",
       "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 20,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-008",
+      "document_kind": null,
+      "key": "VN1-ASTRO-REVIEW",
+      "parent": 16,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/20",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzpj4",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Programming",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Review Astro and adopt it if suitable for the product showcase",
+      "native_type_adopted": true
     }
   ],
   "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",
