@@ -55,3 +55,6 @@ The [Core Value wiki page](https://github.com/robert-kuropkat/Doers-of-Stuff/wik
 
 
 Marketing Plan #15 MP-D09 / Task #18 now includes visual-novel duration positioning research with community bands, distinct developer claims and player-report examples, measurement caveats and first-read/all-content/skip distinctions. It sets no VN1 runtime or Task size score.
+
+
+The founder clarified the distribution intent: the complete story is free/optionally supported on non-Steam venues, including free browser versions. Steam pricing substitutes for the desired pay-as-you-like option; achievements are intended added value for purchasers. Exact price, duration and achievement implementation remain review decisions in the private plans.
