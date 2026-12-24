@@ -12,6 +12,7 @@ def main():
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument('--config',type=Path,default=Path(__file__).resolve().parents[1]/'config/project-fields.json')
     ap.add_argument('--output',type=Path)
+    ap.add_argument('--require-complete',action='store_true',help='Also fail when canonical Project issues have not been registered for normalization')
     args=ap.parse_args()
     cfg=json.loads(args.config.read_text(encoding='utf-8'))
     fields='fieldValues(first:50){nodes{... on ProjectV2ItemFieldSingleSelectValue{name field{... on ProjectV2FieldCommon{name}}} ... on ProjectV2ItemFieldDateValue{date field{... on ProjectV2FieldCommon{name}}}}}'
@@ -20,7 +21,7 @@ def main():
         items(first:100,after:$after){
           pageInfo{hasNextPage endCursor}
           nodes{id FIELD_VALUES content{... on Issue{
-            id number title url body state stateReason repository{nameWithOwner}
+            id number title url body state stateReason issueType{name} repository{nameWithOwner}
             labels(first:50){nodes{name}} assignees(first:10){totalCount}
             parent{number repository{nameWithOwner}} subIssues{totalCount}
           }}}
@@ -51,6 +52,9 @@ def main():
         label='kind:task' if task else 'kind:document'
         kinds={v['name'] for v in issue['labels']['nodes']} & {'kind:task','kind:document'}
         if kinds!={label}:e.append('Task/Document kind labels are not exclusive/correct')
+        native_type=(issue.get('issueType') or {}).get('name')
+        if native_type and native_type!=w['record_class']:e.append('Native issue type conflicts with the configured Task/Document class')
+        if w.get('native_type_adopted') and native_type!=w['record_class']:e.append('Adopted native issue type is missing or differs')
         body=issue['body'] or ''
         if not re.search(r'^\*\*Stable ID:\*\*\s*'+re.escape(w['stable_id'])+r'\s*$',body,re.M):e.append('Stable ID missing or differs from allocated ID')
         if w['stable_id'] in seen:e.append('Duplicate Stable ID')
@@ -99,11 +103,12 @@ def main():
         results.append({'url':url,'record_class':w['record_class'],'stable_id':w['stable_id'],'values':vals,'configuration_errors':e,'review_gaps':g})
         if e:errors.append({'url':url,'errors':e})
         if g:gaps.append({'url':url,'gaps':g})
-    report={'project':cfg['project']['url'],'checked':len(results),'configuration_errors':errors,'review_gap_items':len(gaps),'items':results,'limitations':'Read-only structural/field check; cannot approve relevance, evidence, reviewer decisions, or source acceptance. No fields/statuses changed.'}
+    unmapped=[{'url':u,'title':i['content']['title'],'repository':i['content']['repository']['nameWithOwner']} for u,i in items.items() if u not in lookup]
+    report={'project':cfg['project']['url'],'project_issue_items':len(items),'checked':len(results),'configuration_errors':errors,'review_gap_items':len(gaps),'unmapped_items':unmapped,'items':results,'limitations':'Read-only structural/field check of registered items; unregistered Project issues are separately reported, not silently counted as normalized. Cannot approve relevance, evidence, reviewer decisions, or source acceptance. No fields/statuses changed.'}
     if args.output:
         args.output.parent.mkdir(parents=True,exist_ok=True)
         args.output.write_text(json.dumps(report,indent=2,ensure_ascii=False)+'\n',encoding='utf-8')
-    print(f'Checked {len(results)} issues; {len(errors)} configuration errors; {len(gaps)} items with review gates still open.')
+    print(f'Checked {len(results)} registered issues of {len(items)} Project issues; {len(errors)} configuration errors; {len(gaps)} registered items with review gates still open; {len(unmapped)} unregistered intake items.')
     for error in errors:print(error['url'],error['errors'])
-    return bool(errors)
+    return bool(errors or (args.require_complete and unmapped))
 if __name__=='__main__':raise SystemExit(main())

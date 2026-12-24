@@ -1046,6 +1046,120 @@
         "Document state"
       ],
       "title": "[TASK] Normalize studio issue metadata within the approved repository scope"
+    },
+    {
+      "repo": "boogie-woogie-woof-demo",
+      "number": 70,
+      "record_class": "Document",
+      "stable_id": "VIS-BWWDEMO-001",
+      "document_kind": "Vision",
+      "key": "BWWDEMO-70",
+      "parent": null,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-demo/issues/70",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUigac",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Product Vision Statement",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-demo",
+      "number": 1,
+      "record_class": "Document",
+      "stable_id": "MIS-BWWDEMO-001",
+      "document_kind": "Mission",
+      "key": "BWWDEMO-1",
+      "parent": 70,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-demo/issues/1",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUigdY",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Phase": "Demo",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Mission Statement (Demo)",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-demo",
+      "number": 129,
+      "record_class": "Document",
+      "stable_id": "PLAN-BWWDEMO-001",
+      "document_kind": "Production Plan",
+      "key": "BWWDEMO-129",
+      "parent": 1,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-demo/issues/129",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUigfE",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Phase": "Demo",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Production Plan",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-demo",
+      "number": 138,
+      "record_class": "Document",
+      "stable_id": "PLAN-BWWDEMO-002",
+      "document_kind": "Production Plan",
+      "key": "BWWDEMO-138",
+      "parent": 129,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-demo/issues/138",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUigis",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Production",
+        "Phase": "Demo",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "[PROD] Process Improvement",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-demo",
+      "number": 139,
+      "record_class": "Task",
+      "stable_id": "TASK-BWWDEMO-001",
+      "document_kind": null,
+      "key": "BWWDEMO-139",
+      "parent": 138,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-demo/issues/139",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUigmc",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Business and Marketing",
+        "Phase": "Demo",
+        "Status": "In progress",
+        "Traceability": "Gap"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "Explore AI for Business Analysis",
+      "native_type_adopted": true
     }
   ],
   "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",

@@ -43,7 +43,7 @@ Only `.github` and VN1 issues were backfilled in the pilot. Broader studio migra
 
 ## Normalization inventory and migration rules
 
-Read-only field snapshots were saved under `.local-output/project-setup` before mutation. The existing Doers of Stuff idea Project uses mixed category/status values (Games, Features, Live Stream, Approved, Scheduled, In Progress, Completed, Ad Campaigns, Events, Community). Existing BWW Status options are Backlog, Children in Progress, In progress, In review, Done. Both have Priority P0/P1/P2 and Size XS/S/M/L/XL. These values remain intact.
+Read-only field snapshots were saved under `.local-output/project-setup` before mutation. The existing Doers of Stuff idea Project uses mixed category/status values (Games, Features, Live Stream, Approved, Scheduled, In Progress, Completed, Ad Campaigns, Events, Community). Existing BWW Status options are Backlog, Children in Progress, In progress, In review, Done. Both initially had Priority P0/P1/P2 and Size XS/S/M/L/XL. Those values were snapshotted and subsequently retired under the founder decision below.
 
 | Existing value or practice | Normalization rule |
 | --- | --- |
@@ -52,8 +52,8 @@ Read-only field snapshots were saved under `.local-output/project-setup` before 
 | In progress / In review / Done | Candidate In progress / Review / Done only for Tasks, with evidence and closure checks |
 | Children in Progress | Derived child progress; not evidence of the document's acceptance or a Task's own Status |
 | Approved | Review what was approved; do not automatically infer document Accepted or Task Ready |
-| P0/P1/P2 | Review semantics before mapping to Urgent/High/Medium/Low |
-| Size XL | Decompose or justify; do not silently map to Effort L |
+| Legacy P0/P1/P2 Priority | Retired by founder decision; do not recreate or remap |
+| Legacy XS–XL Size | Retired by founder decision; do not recreate or remap |
 | Owner, dates, estimates, source acceptance missing | Leave unresolved and report the gap; do not manufacture values |
 
 Normalize one classified, reviewed branch at a time and retain before/after values. Existing studio Projects are legacy workflow views pending migration; they are not competing authorities for the pilot's new fields. Do not duplicate independently maintained operational values across Projects. Personal Projects are out of scope.
@@ -81,3 +81,15 @@ The Project and its saved views are private and the URLs are valid. GitHub may s
 - [Document Review](https://github.com/users/robert-kuropkat/projects/15/views/3)
 
 The saved filters quote label names containing colons. Browser verification found all 11 Tasks in Inbox. Document Review uses hierarchy display, so collapsed Vision roots can hide child rows; expand the hierarchy to review descendants. Turning hierarchy off would show 20 flat document rows, but that optional shared layout change was not saved.
+
+## BWW normalization follow-up
+
+The founder retained Family Studio as canonical and BWW Project #11 as a legacy view. A five-issue demo branch now uses native Task/Document types, unique body IDs, and canonical fields; the legacy fields remain unchanged. Auto-add enrolled additional unnormalized descendants, so coverage is now reported separately: 36 registered items validated without configuration errors, and 156 additional intake items. See the [first-pass report](normalization-bww-first-pass.md) for exact scope, retained review gaps, and view dependencies. Earlier 31-item counts above describe the initial rollout, not current full Project coverage.
+
+## Founder decision: retire legacy priority and sizing
+
+After the first trial, the founder explicitly rejected P0/P1/P2 Priority and XS/S/M/L/XL Size as irrelevant to the current studio structure. Both fields were removed from the five existing studio Projects: BWW #11, studio idea board #8, Biff Blazzor #5, Livestream #13, and Introduction to Programming #14. This supersedes the earlier decision to retain those two legacy fields pending semantic mapping; their values are archived, not translated into another score.
+
+Ten field definitions and their original option IDs/values, item values, and dependent view settings were captured in ignored local snapshots under `.local-output/retire-scoring-fields`. Dependent field columns/grouping/sorting were removed with the fields; the BWW and class “Prioritized backlog” views were renamed “Backlog.” All original memberships and other captured values remained unchanged. Personal Projects #1, #2, and #3 retained their field definitions, views, and captured item values unchanged. No personal repositories were normalized.
+
+Family Studio's newer Priority (Urgent/High/Medium/Low) and Effort (XS/S/M/L) are a separate pending clarification. They have not been removed or silently retained as an approved replacement. Do not recreate the retired legacy fields through a template or migration script.
