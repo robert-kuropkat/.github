@@ -27,3 +27,7 @@ Existing onboarding commands/config remain valid. After canonical issue adoption
 ## Published review drafts
 
 The initial issue drafts are now published with actual parent links. See the [publication register](published-issue-drafts.md) for URLs, source authority, and remaining acceptance gates. The commands above still only prepare/check local files; they do not publish issues.
+
+## Repository labels are a separate setup step
+
+Copy reviewed label definitions after GitHub repository creation and before seeding issues. Git clone and shared templates do not transfer them. The [setup guide](https://github.com/robert-kuropkat/Doers-of-Stuff/wiki/Repository-Setup#step-1a-copy-and-review-repository-labels) includes the demo-to-VN1 command, source selection, conflict checks, and the no-force default. Shared labels and product labels need normalization before either repository is treated as a complete studio baseline.

@@ -27,8 +27,8 @@ Stable ID and Document kind remain **body-authoritative**, following the persona
 
 The Project includes the original 26 `.github` drafts, the four VN1 issues (including its existing Vision/Mission so the full chain is visible), and [normalization Task #28](https://github.com/robert-kuropkat/.github/issues/28). There are 20 Document items and 11 Task items. Existing repository Visions remain separate parentless roots.
 
-- [**Studio Tasks**](https://github.com/users/robert-kuropkat/projects/15/views/2) — board, `label:kind:task is:open`, with task fields.
-- [**Document Review**](https://github.com/users/robert-kuropkat/projects/15/views/3) — table, `label:kind:document`, showing Document state and native parent. This is a document library/review view; add a state filter when focusing on a subset.
+- [**Studio Tasks**](https://github.com/users/robert-kuropkat/projects/15/views/2) — board, `label:"kind:task" is:open`, with task fields.
+- [**Document Review**](https://github.com/users/robert-kuropkat/projects/15/views/3) — table, `label:"kind:document"`, showing Document state and native parent. This is a document library/review view; add a state filter when focusing on a subset.
 - [**All Studio Records**](https://github.com/users/robert-kuropkat/projects/15/views/4) — table with both state fields, labels, parent, repository, discipline, and planning metadata. A blank inapplicable state is intentional.
 
 The Project is private. A filtered view is not an access boundary; repository permissions continue to govern private issues. No family accounts were guessed or granted access. Workflow read-back found GitHub’s default **Auto-add sub-issues to project** enabled. It enrolls children but does not classify them or populate their fields, so new children still need intake validation. Auto-close issue, Item added to project, Item closed, Pull request linked to issue, and Pull request merged workflows are disabled. No automatic Ready/Done review approval, field population, or state/closure synchronization has been installed; maintain those decisions manually until separately tested.
@@ -71,3 +71,13 @@ python tools/validate_project_fields.py --output .local-output/project-setup/val
 The validator is read-only and reports live drift; it does not grant Ready, change Traceability to Valid, accept documents, or overwrite issue edits. Review the output rather than treating exit 0 as readiness. Date, reviewer, criteria-to-evidence mapping, exception decisions, and semantic alignment still need human review.
 
 [project-fields.json](../config/project-fields.json) records exact Project/field/option/item IDs and initial mappings for export and validation. It is an implementation mapping, not a second editable copy of live workflow state. An exporter must resolve the live canonical Project values and fail visibly if access is missing. GitHub issue open/closed state remains distinct from task Status.
+
+## Opening private Project links
+
+The Project and its saved views are private and the URLs are valid. GitHub may show Page not found when a browser is signed out or using a different account. GitHub CLI authorization is separate from browser sign-in; signing in on Edge does not sign in the chat's embedded browser. Open these links in a browser signed in as `robert-kuropkat` (or an explicitly authorized collaborator). Do not make the Project public to work around a browser-session problem.
+
+- [Family Studio](https://github.com/users/robert-kuropkat/projects/15)
+- [Studio Tasks](https://github.com/users/robert-kuropkat/projects/15/views/2)
+- [Document Review](https://github.com/users/robert-kuropkat/projects/15/views/3)
+
+The saved filters quote label names containing colons. Browser verification found all 11 Tasks in Inbox. Document Review uses hierarchy display, so collapsed Vision roots can hide child rows; expand the hierarchy to review descendants. Turning hierarchy off would show 20 flat document rows, but that optional shared layout change was not saved.

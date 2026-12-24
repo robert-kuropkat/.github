@@ -1054,7 +1054,7 @@
       "id": "PVTV_lAHOAEMca84Bw89qzgNISeU",
       "name": "Studio Tasks",
       "layout": "BOARD_LAYOUT",
-      "filter": "label:kind:task is:open",
+      "filter": "label:\"kind:task\" is:open",
       "number": 2,
       "url": "https://github.com/users/robert-kuropkat/projects/15/views/2"
     },
@@ -1062,7 +1062,7 @@
       "id": "PVTV_lAHOAEMca84Bw89qzgNISeY",
       "name": "Document Review",
       "layout": "TABLE_LAYOUT",
-      "filter": "label:kind:document",
+      "filter": "label:\"kind:document\"",
       "number": 3,
       "url": "https://github.com/users/robert-kuropkat/projects/15/views/3"
     },
