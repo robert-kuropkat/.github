@@ -17,6 +17,8 @@ assignees: ''
 **Parent / pillar / canonical issue:** [Links] 
 **Quality level:** [Current → target]
 
+**Early Test Plan:** [Link the initial plan and review cases while this brief is drafted; do not wait for implementation to define expected results and reviewers.]  
+
 **Record class:** Document  
 **Document kind:** Feature Brief  
 **Parent contribution:** [GDD pillar and applicable mission outcome.]

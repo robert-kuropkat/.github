@@ -5,6 +5,7 @@ This repository contains reusable issue templates and local onboarding preparati
 ## Start here
 
 - [Current process trial: VN1](docs/vn1-process-trial.md)
+- [VN1 opening review pack and Test Plan](docs/vn1-opening-review-pack.md)
 
 - [Live Project fields, validation, and scope](docs/live-project-fields.md)
 - [Work selection and target dates: no priority or size scoring](docs/work-selection-and-dates.md)

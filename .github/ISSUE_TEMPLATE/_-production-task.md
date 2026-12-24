@@ -63,6 +63,7 @@ Tasks are the only work items. Do not begin until the actual parent chain, relev
 
 ## 6. Verification and Review
 
+**Test Plan / case IDs / review roles:** [Canonical Test Plan URL and applicable cases, including who reviews what; identify deliberate written-source review versus playable-build execution.]  
 **Verification method / build / environment:** [Procedure, test data, build or asset version, hardware where relevant.]  
 **Approval / reviewer:** [Required person and review scope.]  
 **Acceptance decision:** [Reviewer / date / accepted or rework / criteria results / evidence and exceptions.]

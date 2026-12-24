@@ -1152,7 +1152,7 @@
       "expected_values": {
         "Studio project": "Boogie, Woogie, Woof",
         "Discipline": "Production",
-        "Document state": "Draft"
+        "Document state": "In review"
       },
       "expected_clear": [
         "Status",
@@ -1174,13 +1174,145 @@
       "expected_values": {
         "Studio project": "Boogie, Woogie, Woof",
         "Discipline": "Documentation",
+        "Status": "Review",
+        "Traceability": "Gap"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Confirm the opening-scene brief from the Miro board",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 9,
+      "record_class": "Document",
+      "stable_id": "TDD-VN1-001",
+      "document_kind": "TDD",
+      "key": "VN1-OPENING-TDD",
+      "parent": 7,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/9",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUy8kY",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Programming",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Opening scene technical design",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 10,
+      "record_class": "Document",
+      "stable_id": "TEST-VN1-001",
+      "document_kind": "Test Plan",
+      "key": "VN1-OPENING-TESTPLAN",
+      "parent": 9,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/10",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUy9ro",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "QA",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Opening scene Test Plan",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 11,
+      "record_class": "Document",
+      "stable_id": "SND-VN1-001",
+      "document_kind": "Sound Design",
+      "key": "VN1-OPENING-SOUND",
+      "parent": 7,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/11",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUy97I",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Music and Audio",
+        "Document state": "Draft"
+      },
+      "expected_clear": [
+        "Status",
+        "Traceability"
+      ],
+      "title": "Opening scene music and sound direction",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 12,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-003",
+      "document_kind": null,
+      "key": "VN1-OPENING-SOUND-TASK",
+      "parent": 11,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/12",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUy-C0",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Music and Audio",
         "Status": "Inbox",
         "Traceability": "Unchecked"
       },
       "expected_clear": [
         "Document state"
       ],
-      "title": "[TASK] Confirm the opening-scene brief from the Miro board",
+      "title": "[TASK] Define opening music and SFX direction",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 13,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-004",
+      "document_kind": null,
+      "key": "VN1-OPENING-ART-TASK",
+      "parent": 7,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/13",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUy-KI",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Art",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Define opening visual assets and placeholder plan",
+      "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 14,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-005",
+      "document_kind": null,
+      "key": "VN1-OPENING-REVIEW-TASK",
+      "parent": 10,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/14",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUy-Rg",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "QA",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Compile opening-brief review observations",
       "native_type_adopted": true
     }
   ],
@@ -1266,9 +1398,15 @@
     "setup_task_issue": 4,
     "merged_baseline": "f9c3ed89220887e20d39ef20aadb3bc835483953",
     "view_url": "https://github.com/users/robert-kuropkat/projects/15/views/5",
-    "next_gate": "Review first playable handoff scope, script/visual assets, accountable executor/reviewer, and source revisions before Ready. Recorded dialogue remains optional; text-only is valid, with translations a future design consideration.",
+    "next_gate": "Founder/family review of opening brief r3 and its scope/script/assets; accept repository invitations and sources before follow-on Tasks become Ready. Written Test Plan and sound/art/review scoping records are linked.",
     "narrative_high_concept_issue": 6,
     "narrative_gdd_issue": 7,
-    "next_authoring_task_issue": 8
+    "next_authoring_task_issue": 8,
+    "opening_tdd_issue": 9,
+    "opening_test_plan_issue": 10,
+    "sound_direction_issue": 11,
+    "sound_scoping_task_issue": 12,
+    "visual_planning_task_issue": 13,
+    "written_review_task_issue": 14
   }
 }

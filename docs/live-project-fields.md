@@ -35,7 +35,7 @@ GitHub's default Auto-add sub-issues workflow remains enabled. It enrolls childr
 
 ## Coverage and repository boundary
 
-The configured register contains the original 31-item pilot, the five-issue BWW demo ancestry trial, Decision Record #29, and the three new VN1 narrative/source/authoring records: **40 registered issues**. VN1 is the current process trial; broader BWW retrofit is paused. See the [VN1 review path](vn1-process-trial.md). Auto-add also enrolled 156 unregistered demo intake issues. They are not silently counted as normalized or Ready. The complete first-pass scope and review gaps are in [the BWW report](normalization-bww-first-pass.md).
+The configured register contains the original 31-item pilot, the five-issue BWW demo ancestry trial, Decision Record #29, and the nine VN1 narrative/technical/review/scoping records: **46 registered issues**. VN1 is the current process trial; broader BWW retrofit is paused. See the [VN1 review path](vn1-process-trial.md). Auto-add also enrolled 156 unregistered demo intake issues. They are not silently counted as normalized or Ready. The complete first-pass scope and review gaps are in [the BWW report](normalization-bww-first-pass.md).
 
 The founder confirmed seven studio repositories: `.github`, `Doers-of-Stuff`, `boogie-woogie-woof`, `boogie-woogie-woof-demo`, `boogie-woogie-woof-vn1`, `DoS-IntroToProgramming`, and `biff-blazzor-series`. All other current repositories are personal, including previously undecided entries. A new repository requires explicit classification. The [allow-list](../config/repository-scope.json) defines the boundary; full personal/private inventory remains local. No Organization, repository transfer, rename, visibility/access, or billing change was made.
 
@@ -50,3 +50,7 @@ python tools/validate_project_fields.py --require-complete --output .local-outpu
 The validator reads live Project fields, native type/label compatibility, unique IDs, ancestry, Task leaves, Vision/Core Value links, and unresolved review gates. It reports unregistered intake separately and never approves semantics or acceptance. `--require-complete` fails while intake remains unregistered. It also rejects any return of retired scoring fields. Zero configuration errors does not mean Ready or Accepted.
 
 [project-fields.json](../config/project-fields.json) stores IDs and configured mappings for validation/export; it is not a competing editable copy of live workflow state. Exports must resolve current Project values and fail visibly on missing access. All source/reviewer/acceptance decisions remain readable review records; founder policy direction is captured in the Decision Record, whose written revision still awaits review.
+
+## Early test planning in the VN1 trial
+
+The [opening review pack](vn1-opening-review-pack.md) adds an early Test Plan with explicit review/build cases and roles. GDD #7 is In review with the Founder assigned; Task #8 is Review / Gap. New source/scoping records remain Draft/Inbox until their review gates pass. Four family invitations are pending acceptance; selected owners are recorded in private source issues without pretending native assignment/access is already active.

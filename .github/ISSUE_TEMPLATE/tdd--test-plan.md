@@ -25,15 +25,19 @@ This is documentation. Use linked Tasks for authoring, research, implementation,
 
 [Verification scope, risks, excluded cases, source requirement/specification revisions, and coverage. Test Plans and specs are sibling documents; use verifies links rather than a second parent.]
 
+## Early review and build coverage
+
+Create the initial plan with the first design/scene brief. Separate written-source review cases from cases requiring implemented assets or a playable build. Identify the review/execution role and decision authority for each case. Record Not run or Blocked honestly; do not report baseline results as feature coverage. Test cases remain documentation, and executing them requires linked Tasks.
+
 ## Setup
 
 [Supported build, environment, hardware, test data, preconditions, instrumentation, and reset/cleanup. The execution Task records the actual build and environment used.]
 
 ## Steps and Desired Outcome
 
-| Case ID | Source R / AC IDs | Setup and action | Expected result and pass condition | Evidence to capture |
-| --- | --- | --- | --- | --- |
-| CASE-01 | [IDs] | [Repeatable steps] | [Observable result, units and boundary] | [Logs / capture / measurements] |
+| Case ID | Source R / AC IDs | Setup and action | Expected result and pass condition | Review / execution role | Evidence to capture |
+| --- | --- | --- | --- | --- | --- |
+| CASE-01 | [IDs] | [Repeatable steps] | [Observable result, units and boundary] | [Actual role/account and final decision owner] | [Logs / capture / measurements] |
 
 Define regression scope and functional, accessibility, performance, or player-experience procedures as applicable. Do not mix an enjoyment observation with a functional pass result.
 
