@@ -26,7 +26,7 @@ Four invitations were sent to founder-confirmed family accounts, matching their 
 
 Use line ID → observation → suggested wording → reason for dialogue feedback. Record each final disposition in the canonical brief. Review the proposed scope/endpoint, wording, and placeholders rather than treating draft publication as approval. Written-source tests can identify rework before code exists; later build cases need a real build and accepted source revision. No scene implementation, final art, generated audio, playable test result, document acceptance, or Task completion is claimed here.
 
-The current field register covers 52 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
+The current field register covers 53 configured items with zero structural/field errors; 156 auto-enrolled legacy BWW intake issues remain unnormalized. Those counts do not establish readiness or semantic acceptance. Broader BWW retrofit stays paused.
 
 
 ## Production planning and QA ownership
@@ -41,3 +41,6 @@ The product showcase is a first-class marketing experience: rich art, responsive
 
 
 [Task #20: Review Astro and adopt it if suitable](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/20) belongs to Release Plan #16 and is assigned to the Founder. It records the framework decision before separate production website implementation.
+
+
+[Task #21: Define product showcase features, content and layout](https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/21) is a Marketing Plan child, separate from Astro Task #20. It covers art, animation, trailer/video, optional sound, likely single-page desktop/mobile structure, content, links and accessibility, with a content/asset matrix and annotated layout as deliverables.

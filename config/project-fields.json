@@ -1446,6 +1446,28 @@
       ],
       "title": "[TASK] Review Astro and adopt it if suitable for the product showcase",
       "native_type_adopted": true
+    },
+    {
+      "repo": "boogie-woogie-woof-vn1",
+      "number": 21,
+      "record_class": "Task",
+      "stable_id": "TASK-VN1-009",
+      "document_kind": null,
+      "key": "VN1-SHOWCASE-DESIGN",
+      "parent": 15,
+      "url": "https://github.com/robert-kuropkat/boogie-woogie-woof-vn1/issues/21",
+      "item_id": "PVTI_lAHOAEMca84Bw89qzhUzrUA",
+      "expected_values": {
+        "Studio project": "Boogie, Woogie, Woof",
+        "Discipline": "Business and Marketing",
+        "Status": "Inbox",
+        "Traceability": "Unchecked"
+      },
+      "expected_clear": [
+        "Document state"
+      ],
+      "title": "[TASK] Define product showcase features, content and layout",
+      "native_type_adopted": true
     }
   ],
   "initialization": "Documents Draft with Status clear; Tasks Inbox and Unchecked. No readiness/acceptance granted.",
