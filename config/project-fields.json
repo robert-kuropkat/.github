@@ -1497,26 +1497,76 @@
     {
       "id": "PVTV_lAHOAEMca84Bw89qzgNISeU",
       "name": "Studio Tasks",
+      "number": 2,
       "layout": "BOARD_LAYOUT",
       "filter": "label:\"kind:task\" is:open",
-      "number": 2,
-      "url": "https://github.com/users/robert-kuropkat/projects/15/views/2"
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/2",
+      "group_by": [],
+      "vertical_group_by": [
+        "Status"
+      ],
+      "visible_fields": [
+        "Title",
+        "Repository",
+        "Assignees",
+        "Parent issue",
+        "Studio project",
+        "Phase",
+        "Discipline",
+        "Status",
+        "Traceability",
+        "Start date",
+        "Target date"
+      ],
+      "column_by": "Status"
     },
     {
       "id": "PVTV_lAHOAEMca84Bw89qzgNISeY",
       "name": "Document Review",
-      "layout": "TABLE_LAYOUT",
-      "filter": "label:\"kind:document\"",
       "number": 3,
-      "url": "https://github.com/users/robert-kuropkat/projects/15/views/3"
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:document\" document-state:Draft,\"In review\"",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/3",
+      "group_by": [
+        "Document state"
+      ],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Repository",
+        "Assignees",
+        "Parent issue",
+        "Studio project",
+        "Phase",
+        "Discipline",
+        "Document state",
+        "Target date"
+      ]
     },
     {
       "id": "PVTV_lAHOAEMca84Bw89qzgNISec",
       "name": "All Studio Records",
+      "number": 4,
       "layout": "TABLE_LAYOUT",
       "filter": "",
-      "number": 4,
-      "url": "https://github.com/users/robert-kuropkat/projects/15/views/4"
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/4",
+      "group_by": [],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Repository",
+        "Assignees",
+        "Parent issue",
+        "Studio project",
+        "Phase",
+        "Discipline",
+        "Labels",
+        "Status",
+        "Document state",
+        "Traceability",
+        "Start date",
+        "Target date"
+      ]
     },
     {
       "id": "PVTV_lAHOAEMca84Bw89qzgNI1P0",
@@ -1524,7 +1574,273 @@
       "number": 5,
       "layout": "TABLE_LAYOUT",
       "filter": "repo:robert-kuropkat/boogie-woogie-woof-vn1",
-      "url": "https://github.com/users/robert-kuropkat/projects/15/views/5"
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/5",
+      "group_by": [],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Repository",
+        "Assignees",
+        "Parent issue",
+        "Status",
+        "Document state",
+        "Traceability",
+        "Target date"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ20",
+      "name": "My Tasks",
+      "number": 6,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open assignee:@me",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/6",
+      "group_by": [
+        "Status"
+      ],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ24",
+      "name": "Programming and Integration",
+      "number": 7,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open discipline:Programming",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/7",
+      "group_by": [
+        "Status"
+      ],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability",
+        "Milestone"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ28",
+      "name": "Art Production",
+      "number": 8,
+      "layout": "BOARD_LAYOUT",
+      "filter": "label:\"kind:task\" is:open discipline:Art",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/8",
+      "group_by": [],
+      "vertical_group_by": [
+        "Status"
+      ],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability"
+      ],
+      "column_by": "Status"
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ3E",
+      "name": "Music and Audio",
+      "number": 9,
+      "layout": "BOARD_LAYOUT",
+      "filter": "label:\"kind:task\" is:open discipline:\"Music and Audio\"",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/9",
+      "group_by": [],
+      "vertical_group_by": [
+        "Status"
+      ],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability",
+        "Milestone"
+      ],
+      "column_by": "Status"
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ3Q",
+      "name": "QA and Verification",
+      "number": 10,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open discipline:QA",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/10",
+      "group_by": [
+        "Status"
+      ],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability",
+        "Milestone"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ3Y",
+      "name": "Business and Marketing",
+      "number": 11,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open discipline:\"Business and Marketing\"",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/11",
+      "group_by": [
+        "Status"
+      ],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ7E",
+      "name": "Mission and Release Roadmap",
+      "number": 12,
+      "layout": "ROADMAP_LAYOUT",
+      "filter": "label:\"kind:task\" is:open status:Ready,\"In progress\",Blocked,Review",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/12",
+      "group_by": [],
+      "vertical_group_by": [],
+      "visible_fields": [],
+      "date_fields": {
+        "start": "Start date",
+        "target": "Target date",
+        "verification": "Saved and rechecked through the signed-in UI"
+      }
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ7U",
+      "name": "Traceability Exceptions",
+      "number": 13,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open traceability:Unchecked,Gap,Stale",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/13",
+      "group_by": [],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ7g",
+      "name": "Missing Traceability",
+      "number": 14,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open no:traceability",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/14",
+      "group_by": [],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ7k",
+      "name": "Blocked Tasks",
+      "number": 15,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open status:Blocked",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/15",
+      "group_by": [],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ7o",
+      "name": "Tasks Awaiting Review",
+      "number": 16,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:task\" is:open status:Review",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/16",
+      "group_by": [],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Status",
+        "Parent issue",
+        "Discipline",
+        "Phase",
+        "Target date",
+        "Traceability"
+      ]
+    },
+    {
+      "id": "PVTV_lAHOAEMca84Bw89qzgNKQ7s",
+      "name": "Document Library",
+      "number": 17,
+      "layout": "TABLE_LAYOUT",
+      "filter": "label:\"kind:document\" document-state:Accepted,Superseded",
+      "url": "https://github.com/users/robert-kuropkat/projects/15/views/17",
+      "group_by": [
+        "Document state"
+      ],
+      "vertical_group_by": [],
+      "visible_fields": [
+        "Title",
+        "Assignees",
+        "Document state",
+        "Parent issue",
+        "Studio project",
+        "Phase",
+        "Target date"
+      ]
     }
   ],
   "workflows": [

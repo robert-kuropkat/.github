@@ -26,7 +26,7 @@ Stable ID and Document kind stay canonical body metadata. Native Task/Document t
 ## Views and access
 
 - [Studio Tasks](https://github.com/users/robert-kuropkat/projects/15/views/2): board, `label:"kind:task" is:open`.
-- [Document Review](https://github.com/users/robert-kuropkat/projects/15/views/3): table, `label:"kind:document"`, saved with the founder-preferred collapsed hierarchy; expand roots to read children.
+- [Document Review](https://github.com/users/robert-kuropkat/projects/15/views/3): table, `label:"kind:document" document-state:Draft,"In review"`, grouped by Document state and saved with the founder-preferred collapsed hierarchy; expand roots to read children.
 - [All Studio Records](https://github.com/users/robert-kuropkat/projects/15/views/4): both state fields and identity/planning context; blank inapplicable state values are intentional.
 
 Open private Project links in a browser signed in as `robert-kuropkat` or an authorized collaborator. The chat's embedded browser may be signed out even when Edge and GitHub CLI are authorized; GitHub then returns Page not found. Do not change Project visibility to work around sign-in.
@@ -54,3 +54,8 @@ The validator reads live Project fields, native type/label compatibility, unique
 ## Early test planning in the VN1 trial
 
 The [opening review pack](vn1-opening-review-pack.md) adds an early Test Plan with explicit review/build cases and roles. GDD #7 is In review with the Founder assigned; Task #8 is Review / Gap. New source/scoping records remain Draft/Inbox until their review gates pass. All four family invitations are accepted; selected contributors are natively assigned. QA is the primary owner of Test Plans; Founder retains final approval authority. Marketing and Release planning records are Draft with separate leaf decision Tasks.
+
+
+## Dashboard rollout
+
+All sixteen saved views are now documented in the [live dashboard register](family-studio-live-views.md). Twelve missing views were added and the unused default View 1 removed. Document Review is Draft/In review; Document Library is Accepted/Superseded. API-visible configuration is recorded in config/project-fields.json; roadmap dates and UI groupings were saved and verified. Charts/historical reports remain separate proposals.
